@@ -95,8 +95,8 @@ function Nav() {
 
 function Hero() {
   return (
-    <section id="top" className="relative border-b border-[color:var(--border)] overflow-hidden">
-      <div className="absolute inset-0 -z-10">
+    <section id="top" className="relative isolate border-b border-[color:var(--border)] overflow-hidden">
+      <div className="absolute inset-0 z-0">
         <img
           src={heroPrado.url}
           alt="Paseo del Prado promenade in Havana, Cuba"
@@ -110,7 +110,7 @@ function Hero() {
           }}
         />
       </div>
-      <div className="mx-auto max-w-[1240px] px-6 md:px-10 pt-24 md:pt-36 pb-20 md:pb-28 text-[#F6F3EC]">
+      <div className="relative z-10 mx-auto max-w-[1240px] px-6 md:px-10 pt-24 md:pt-36 pb-20 md:pb-28 text-[#F6F3EC]">
         <p className="eyebrow" style={{ color: "var(--brass)" }} data-reveal>
           Miami · Strategic Digital Assets
         </p>
@@ -147,7 +147,7 @@ function Hero() {
           </a>
         </div>
       </div>
-      <div className="border-t border-[color:var(--border)]/30 relative">
+      <div className="relative z-10 border-t border-[color:var(--border)]/30">
         <div className="mx-auto max-w-[1240px] px-6 md:px-10 py-5">
           <p className="font-mono text-[10px] uppercase tracking-[0.24em] text-[#C9C3B2]">
             Aviation · Airports · Maritime · Arrival Infrastructure
