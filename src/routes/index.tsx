@@ -158,7 +158,7 @@ function Thesis() {
     <section id="thesis" className="border-b border-[color:var(--border)]">
       <div className="mx-auto max-w-[1240px] px-6 md:px-10 py-24 md:py-32">
         <p className="eyebrow" data-reveal>
-          The Thesis
+          The Opportunity
         </p>
         <h2
           className="mt-6 font-serif text-[40px] md:text-[60px] leading-[1.05] tracking-[-0.015em] max-w-[16ch]"
