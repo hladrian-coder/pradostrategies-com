@@ -50,7 +50,7 @@ function useReveal() {
 
 function Nav() {
   const links = [
-    ["Thesis", "#thesis"],
+    ["Opportunity", "#thesis"],
     ["Portfolio", "#portfolio"],
     ["Approach", "#approach"],
     ["Inquire", "#inquire"],
