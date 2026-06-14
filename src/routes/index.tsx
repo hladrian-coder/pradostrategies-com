@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useRef, useState, type FormEvent } from "react";
+import heroPrado from "@/assets/hero-prado.jpg";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -94,19 +95,36 @@ function Nav() {
 
 function Hero() {
   return (
-    <section id="top" className="border-b border-[color:var(--border)]">
-      <div className="mx-auto max-w-[1240px] px-6 md:px-10 pt-24 md:pt-36 pb-20 md:pb-28">
+    <section id="top" className="relative border-b border-[color:var(--border)] overflow-hidden">
+      <div className="absolute inset-0 -z-10">
+        <img
+          src={heroPrado}
+          alt="Paseo del Prado promenade in Havana, Cuba"
+          width={1920}
+          height={1280}
+          className="w-full h-full object-cover"
+        />
+        <div
+          className="absolute inset-0"
+          style={{
+            background:
+              "linear-gradient(to bottom, rgba(20,30,28,0.45) 0%, rgba(20,30,28,0.6) 50%, rgba(15,22,20,0.78) 100%)",
+          }}
+        />
+      </div>
+      <div className="mx-auto max-w-[1240px] px-6 md:px-10 pt-24 md:pt-36 pb-20 md:pb-28 text-[#F6F3EC]">
         <p className="eyebrow" style={{ color: "var(--brass)" }} data-reveal>
           Miami · Strategic Digital Assets
         </p>
         <h1
-          className="mt-8 font-serif text-[44px] sm:text-[64px] md:text-[88px] leading-[1.02] tracking-[-0.02em] max-w-[14ch]"
+          className="mt-8 font-serif text-[44px] sm:text-[64px] md:text-[88px] leading-[1.02] tracking-[-0.02em] max-w-[14ch] text-[#F6F3EC]"
+          style={{ textShadow: "0 2px 24px rgba(0,0,0,0.45)" }}
           data-reveal
         >
           The names a new Cuba will be built on.
         </h1>
         <p
-          className="mt-10 measure text-[19px] text-[color:var(--muted-foreground)] leading-[1.6]"
+          className="mt-10 measure text-[19px] leading-[1.6] text-[#E8E3D5]"
           data-reveal
         >
           Prado Strategies holds a curated portfolio of premium Cuba domain names — the digital
@@ -116,21 +134,24 @@ function Hero() {
         <div className="mt-10 flex flex-wrap items-center gap-6" data-reveal>
           <a
             href="#inquire"
-            className="inline-flex items-center bg-[color:var(--accent)] text-[color:var(--accent-foreground)] px-6 py-3 font-mono text-[11px] uppercase tracking-[0.18em] hover:opacity-90 transition-opacity"
+            className="inline-flex items-center px-6 py-3 font-mono text-[11px] uppercase tracking-[0.18em] transition-colors"
+            style={{ backgroundColor: "var(--brass)", color: "#1C1A17" }}
+            onMouseEnter={(e) => (e.currentTarget.style.backgroundColor = "#8E6B2E")}
+            onMouseLeave={(e) => (e.currentTarget.style.backgroundColor = "var(--brass)")}
           >
             Inquire about the portfolio
           </a>
           <a
             href="#thesis"
-            className="font-body text-[15px] text-[color:var(--foreground)] border-b border-[color:var(--foreground)] hover:text-[color:var(--accent)] hover:border-[color:var(--accent)] transition-colors"
+            className="font-body text-[15px] text-[#F6F3EC] border-b border-[#F6F3EC] hover:text-[color:var(--brass)] hover:border-[color:var(--brass)] transition-colors"
           >
-            Read the thesis →
+            Read the opportunity →
           </a>
         </div>
       </div>
-      <div className="border-t border-[color:var(--border)]">
+      <div className="border-t border-[color:var(--border)]/30 relative">
         <div className="mx-auto max-w-[1240px] px-6 md:px-10 py-5">
-          <p className="font-mono text-[10px] uppercase tracking-[0.24em] text-[color:var(--muted-foreground)]">
+          <p className="font-mono text-[10px] uppercase tracking-[0.24em] text-[#C9C3B2]">
             Aviation · Airports · Maritime · Arrival Infrastructure
           </p>
         </div>
@@ -164,7 +185,7 @@ function Thesis() {
           className="mt-6 font-serif text-[40px] md:text-[60px] leading-[1.05] tracking-[-0.015em] max-w-[16ch]"
           data-reveal
         >
-          The Opportunity.
+          Why Cuba. Why now.
         </h2>
         <div className="mt-16 md:mt-20 grid gap-12 md:gap-16">
           {points.map((p, i) => (
@@ -208,7 +229,7 @@ function Portfolio() {
     },
   ];
   return (
-    <section id="portfolio" className="border-b border-[color:var(--border)] bg-[color:var(--muted)]/40">
+    <section id="portfolio" className="border-b border-[color:var(--border)] bg-[color:var(--background-alt)]">
       <div className="mx-auto max-w-[1240px] px-6 md:px-10 py-24 md:py-32">
         <p className="eyebrow" data-reveal>
           The Portfolio
@@ -231,7 +252,7 @@ function Portfolio() {
           {cats.map((c, i) => (
             <article
               key={i}
-              className="bg-[color:var(--background)] p-8 md:p-10 flex flex-col"
+              className="group bg-[color:var(--background)] p-8 md:p-10 flex flex-col relative transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_18px_40px_-24px_rgba(31,77,68,0.45)]"
               data-reveal
             >
               <h3 className="font-serif text-[28px] md:text-[32px] leading-[1.15] tracking-[-0.01em]">
@@ -248,6 +269,7 @@ function Portfolio() {
                   {c.asset}
                 </p>
               </div>
+              <span className="pointer-events-none absolute left-0 bottom-0 h-[2px] w-0 bg-[color:var(--accent)] transition-all duration-300 group-hover:w-full" />
             </article>
           ))}
         </div>
@@ -271,15 +293,18 @@ function Figures() {
     { n: "10 yrs+", l: "Operator experience behind the portfolio" },
   ];
   return (
-    <section className="border-b border-[color:var(--border)]">
+    <section className="border-b border-[color:var(--border)] bg-[color:var(--accent)]">
       <div className="mx-auto max-w-[1240px] px-6 md:px-10 py-16 md:py-20">
-        <div className="grid grid-cols-2 md:grid-cols-4 divide-x divide-[color:var(--border)]">
+        <div className="grid grid-cols-2 md:grid-cols-4 divide-x divide-[#F6F3EC]/15">
           {figs.map((f, i) => (
             <div key={i} className="px-4 md:px-8 first:pl-0 py-4" data-reveal>
-              <div className="font-serif text-[48px] md:text-[68px] leading-none tracking-[-0.02em] text-[color:var(--foreground)]">
+              <div
+                className="font-serif text-[48px] md:text-[68px] leading-none tracking-[-0.02em]"
+                style={{ color: "var(--brass)" }}
+              >
                 {f.n}
               </div>
-              <div className="mt-4 font-mono text-[10px] uppercase tracking-[0.2em] text-[color:var(--muted-foreground)] max-w-[22ch]">
+              <div className="mt-4 font-mono text-[10px] uppercase tracking-[0.2em] text-[#E8E3D5] max-w-[22ch]">
                 {f.l}
               </div>
             </div>
@@ -335,7 +360,7 @@ function Approach() {
     },
   ];
   return (
-    <section id="approach" className="border-b border-[color:var(--border)]">
+    <section id="approach" className="border-b border-[color:var(--border)] bg-[color:var(--background-alt)]">
       <div className="mx-auto max-w-[1240px] px-6 md:px-10 py-24 md:py-32">
         <p className="eyebrow" data-reveal>
           Approach
@@ -400,7 +425,7 @@ function Inquire() {
     "w-full bg-transparent border-b border-[color:var(--border)] py-3 text-[16px] text-[color:var(--foreground)] focus:outline-none focus:border-[color:var(--accent)] transition-colors";
   const label = "font-mono text-[10px] uppercase tracking-[0.2em] text-[color:var(--muted-foreground)]";
   return (
-    <section id="inquire" className="border-b border-[color:var(--border)] bg-[color:var(--muted)]/40">
+    <section id="inquire" className="border-b border-[color:var(--border)] bg-[color:var(--background-alt)]">
       <div className="mx-auto max-w-[1240px] px-6 md:px-10 py-24 md:py-32 grid md:grid-cols-[1fr_1.2fr] gap-16">
         <div>
           <p className="eyebrow" data-reveal>
@@ -482,7 +507,7 @@ function Footer() {
         </p>
         <ul className="flex md:justify-end gap-6">
           {[
-            ["Thesis", "#thesis"],
+            ["Opportunity", "#thesis"],
             ["Portfolio", "#portfolio"],
             ["Approach", "#approach"],
             ["Inquire", "#inquire"],
