@@ -491,8 +491,8 @@ function Inquire() {
 function Footer() {
   return (
     <footer>
-      <div className="mx-auto max-w-[1240px] px-6 md:px-10 py-14 grid md:grid-cols-3 gap-8 items-start">
-        <div>
+      <div className="mx-auto max-w-[1240px] px-6 md:px-10 py-14 grid md:grid-cols-3 gap-12 items-start">
+        <div className="min-w-0">
           <div className="font-serif text-[20px]">
             PRADO <span className="text-[color:var(--muted-foreground)] font-normal">Strategies</span>
           </div>
@@ -500,10 +500,10 @@ function Footer() {
             © 2026 Prado Strategies · Miami, Florida
           </p>
         </div>
-        <p className="italic text-[14px] text-[color:var(--muted-foreground)] measure">
+        <p className="italic text-[14px] text-[color:var(--muted-foreground)] min-w-0">
           A private holding company. All assets held in compliance with U.S. law.
         </p>
-        <ul className="flex md:justify-end gap-6">
+        <ul className="flex flex-wrap md:justify-end gap-x-6 gap-y-3 min-w-0">
           {[
             ["Opportunity", "#thesis"],
             ["Portfolio", "#portfolio"],
