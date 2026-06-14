@@ -147,7 +147,7 @@ function Hero() {
           </a>
         </div>
       </div>
-      <div className="border-t border-[color:var(--border)]/30 relative">
+      <div className="relative z-10 border-t border-[color:var(--border)]/30">
         <div className="mx-auto max-w-[1240px] px-6 md:px-10 py-5">
           <p className="font-mono text-[10px] uppercase tracking-[0.24em] text-[#C9C3B2]">
             Aviation · Airports · Maritime · Arrival Infrastructure
