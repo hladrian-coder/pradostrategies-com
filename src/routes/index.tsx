@@ -110,7 +110,7 @@ function Hero() {
           }}
         />
       </div>
-      <div className="mx-auto max-w-[1240px] px-6 md:px-10 pt-24 md:pt-36 pb-20 md:pb-28 text-[#F6F3EC]">
+      <div className="relative z-10 mx-auto max-w-[1240px] px-6 md:px-10 pt-24 md:pt-36 pb-20 md:pb-28 text-[#F6F3EC]">
         <p className="eyebrow" style={{ color: "var(--brass)" }} data-reveal>
           Miami · Strategic Digital Assets
         </p>
