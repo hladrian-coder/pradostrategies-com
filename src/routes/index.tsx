@@ -95,8 +95,8 @@ function Nav() {
 
 function Hero() {
   return (
-    <section id="top" className="relative border-b border-[color:var(--border)] overflow-hidden">
-      <div className="absolute inset-0 -z-10">
+    <section id="top" className="relative isolate border-b border-[color:var(--border)] overflow-hidden">
+      <div className="absolute inset-0 z-0">
         <img
           src={heroPrado.url}
           alt="Paseo del Prado promenade in Havana, Cuba"
