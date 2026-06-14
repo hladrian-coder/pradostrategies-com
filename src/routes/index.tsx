@@ -170,12 +170,9 @@ function Thesis() {
           {points.map((p, i) => (
             <div
               key={i}
-              className="grid md:grid-cols-[120px_1fr] gap-6 md:gap-12 pt-10 border-t border-[color:var(--border)]"
+              className="pt-10 border-t border-[color:var(--border)]"
               data-reveal
             >
-              <div className="font-mono text-[11px] uppercase tracking-[0.2em] text-[color:var(--brass)]">
-                Fig. {String(i + 1).padStart(2, "0")}
-              </div>
               <div className="measure">
                 <h3 className="font-serif text-[26px] md:text-[30px] leading-[1.2] tracking-[-0.01em] text-[color:var(--foreground)]">
                   {p.lead}
@@ -237,10 +234,7 @@ function Portfolio() {
               className="bg-[color:var(--background)] p-8 md:p-10 flex flex-col"
               data-reveal
             >
-              <div className="font-mono text-[11px] uppercase tracking-[0.2em] text-[color:var(--brass)]">
-                {String(i + 1).padStart(2, "0")} / 03
-              </div>
-              <h3 className="mt-6 font-serif text-[28px] md:text-[32px] leading-[1.15] tracking-[-0.01em]">
+              <h3 className="font-serif text-[28px] md:text-[32px] leading-[1.15] tracking-[-0.01em]">
                 {c.title}
               </h3>
               <p className="mt-5 text-[17px] text-[color:var(--muted-foreground)] leading-[1.65] flex-1">
@@ -359,10 +353,7 @@ function Approach() {
               className="bg-[color:var(--background)] p-8 md:p-10"
               data-reveal
             >
-              <div className="font-serif text-[44px] text-[color:var(--accent)] leading-none">
-                {s.n}
-              </div>
-              <h3 className="mt-6 font-serif text-[26px] tracking-[-0.01em]">{s.h}</h3>
+              <h3 className="font-serif text-[26px] tracking-[-0.01em]">{s.h}</h3>
               <p className="mt-3 text-[17px] text-[color:var(--muted-foreground)] leading-[1.6]">
                 {s.body}
               </p>
