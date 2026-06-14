@@ -164,7 +164,7 @@ function Thesis() {
           className="mt-6 font-serif text-[40px] md:text-[60px] leading-[1.05] tracking-[-0.015em] max-w-[16ch]"
           data-reveal
         >
-          Why Cuba. Why now.
+          The Opportunity.
         </h2>
         <div className="mt-16 md:mt-20 grid gap-12 md:gap-16">
           {points.map((p, i) => (
