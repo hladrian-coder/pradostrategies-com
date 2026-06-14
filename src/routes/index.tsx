@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useRef, useState, type FormEvent } from "react";
-import heroPrado from "@/assets/hero-prado.jpg";
+import heroPrado from "@/assets/hero-prado.jpg.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -98,10 +98,8 @@ function Hero() {
     <section id="top" className="relative border-b border-[color:var(--border)] overflow-hidden">
       <div className="absolute inset-0 -z-10">
         <img
-          src={heroPrado}
+          src={heroPrado.url}
           alt="Paseo del Prado promenade in Havana, Cuba"
-          width={1920}
-          height={1280}
           className="w-full h-full object-cover"
         />
         <div
