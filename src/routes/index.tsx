@@ -360,7 +360,7 @@ function Approach() {
     },
   ];
   return (
-    <section id="approach" className="border-b border-[color:var(--border)]">
+    <section id="approach" className="border-b border-[color:var(--border)] bg-[color:var(--background-alt)]">
       <div className="mx-auto max-w-[1240px] px-6 md:px-10 py-24 md:py-32">
         <p className="eyebrow" data-reveal>
           Approach
@@ -425,7 +425,7 @@ function Inquire() {
     "w-full bg-transparent border-b border-[color:var(--border)] py-3 text-[16px] text-[color:var(--foreground)] focus:outline-none focus:border-[color:var(--accent)] transition-colors";
   const label = "font-mono text-[10px] uppercase tracking-[0.2em] text-[color:var(--muted-foreground)]";
   return (
-    <section id="inquire" className="border-b border-[color:var(--border)] bg-[color:var(--muted)]/40">
+    <section id="inquire" className="border-b border-[color:var(--border)] bg-[color:var(--background-alt)]">
       <div className="mx-auto max-w-[1240px] px-6 md:px-10 py-24 md:py-32 grid md:grid-cols-[1fr_1.2fr] gap-16">
         <div>
           <p className="eyebrow" data-reveal>
