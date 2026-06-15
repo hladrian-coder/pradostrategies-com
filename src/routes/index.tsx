@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import heroPrado from "@/assets/hero-prado.jpg.asset.json";
+import pradoLogo from "@/assets/prado-logo.png.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({
