@@ -111,8 +111,8 @@ function Hero() {
         />
       </div>
       <div className="relative z-10 mx-auto max-w-[1240px] px-6 md:px-10 pt-24 md:pt-36 pb-20 md:pb-28 text-[#F6F3EC]">
-        <p className="font-mono text-[11px] font-medium uppercase tracking-[0.18em] text-[#D4A85C]" data-reveal style={{ textShadow: "0 1px 8px rgba(0,0,0,0.6)" }}>
-          Miami · Strategic Digital Assets
+        <p className="font-mono text-[11px] font-medium uppercase tracking-[0.18em] text-[#F6F3EC]" data-reveal style={{ textShadow: "0 1px 8px rgba(0,0,0,0.6)" }}>
+          Cuban Domains · Holding Company
         </p>
         <h1
           className="mt-8 font-serif text-[44px] sm:text-[64px] md:text-[88px] leading-[1.02] tracking-[-0.02em] max-w-[14ch] text-[#F6F3EC]"
