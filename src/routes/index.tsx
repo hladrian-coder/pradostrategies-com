@@ -287,7 +287,7 @@ function Figures() {
   const figs = [
     { n: "2M+", l: "Cuban diaspora in the U.S." },
     { n: "90 mi", l: "Florida to Havana" },
-    { n: "1", l: "Registrant per premium domain, ever" },
+    { n: "1 of 1", l: "Per premium domain" },
     { n: "10 yrs+", l: "Operator experience behind the portfolio" },
   ];
   return (
