@@ -456,21 +456,21 @@ function Inquire() {
         <form onSubmit={onSubmit} className="space-y-8" data-reveal>
           <div className="grid sm:grid-cols-2 gap-8">
             <div>
-              <label className={label}>Name</label>
-              <input name="name" required className={field} />
+              <label htmlFor="inquire-name" className={label}>Name</label>
+              <input id="inquire-name" name="name" required className={field} />
             </div>
             <div>
-              <label className={label}>Organization</label>
-              <input name="org" className={field} />
+              <label htmlFor="inquire-org" className={label}>Organization</label>
+              <input id="inquire-org" name="org" className={field} />
             </div>
           </div>
           <div>
-            <label className={label}>Email</label>
-            <input name="email" type="email" required className={field} />
+            <label htmlFor="inquire-email" className={label}>Email</label>
+            <input id="inquire-email" name="email" type="email" required className={field} />
           </div>
           <div>
-            <label className={label}>Area of interest</label>
-            <select name="area" defaultValue="" className={field}>
+            <label htmlFor="inquire-area" className={label}>Area of interest</label>
+            <select id="inquire-area" name="area" defaultValue="" className={field}>
               <option value="" disabled>Select…</option>
               <option>Airports & Gateways</option>
               <option>Private Aviation</option>
@@ -480,8 +480,8 @@ function Inquire() {
             </select>
           </div>
           <div>
-            <label className={label}>Message</label>
-            <textarea name="message" rows={4} className={field} />
+            <label htmlFor="inquire-message" className={label}>Message</label>
+            <textarea id="inquire-message" name="message" rows={4} className={field} />
           </div>
           <button
             type="submit"
