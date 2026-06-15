@@ -416,7 +416,7 @@ function Inquire() {
     e.preventDefault();
     const f = new FormData(e.currentTarget);
     const body = `Name: ${f.get("name")}%0AOrganization: ${f.get("org")}%0AEmail: ${f.get("email")}%0AArea of interest: ${f.get("area")}%0A%0A${f.get("message")}`;
-    window.location.href = `mailto:contact@pradostrategies.com?subject=Portfolio%20Inquiry&body=${body}`;
+    window.location.href = `mailto:info@royalpalmelite.com?subject=Portfolio%20Inquiry&body=${body}`;
     setSent(true);
   }
   const field =
@@ -442,9 +442,16 @@ function Inquire() {
             Acquisition and partnership inquiries are received in confidence and answered
             personally.
           </p>
-          <p className="mt-10 font-mono text-[13px] text-[color:var(--accent)]" data-reveal>
-            contact@pradostrategies.com
+          <p className="mt-6 text-[13px] italic text-[color:var(--muted-foreground)]" data-reveal>
+            Prado Strategies is a sub-brand of Royal Palm Elite Services.
           </p>
+          <a
+            href="mailto:info@royalpalmelite.com"
+            className="mt-8 inline-block font-mono text-[13px] text-[color:var(--accent)] hover:opacity-80 transition-opacity"
+            data-reveal
+          >
+            info@royalpalmelite.com
+          </a>
         </div>
         <form onSubmit={onSubmit} className="space-y-8" data-reveal>
           <div className="grid sm:grid-cols-2 gap-8">
