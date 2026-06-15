@@ -111,7 +111,7 @@ function Hero() {
         />
       </div>
       <div className="relative z-10 mx-auto max-w-[1240px] px-6 md:px-10 pt-24 md:pt-36 pb-20 md:pb-28 text-[#F6F3EC]">
-        <p className="eyebrow" style={{ color: "var(--brass)" }} data-reveal>
+        <p className="font-mono text-[11px] font-medium uppercase tracking-[0.18em] text-[#D4A85C]" data-reveal style={{ textShadow: "0 1px 8px rgba(0,0,0,0.6)" }}>
           Miami · Strategic Digital Assets
         </p>
         <h1
