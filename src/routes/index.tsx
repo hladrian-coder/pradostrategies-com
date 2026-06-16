@@ -281,6 +281,29 @@ function Portfolio() {
           ))}
         </div>
 
+        <a
+          href="/cubaanalytics"
+          className="group mt-px block bg-[#0E100C] text-[#ECE7DC] p-8 md:p-10 border border-[color:var(--border)] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_18px_40px_-24px_rgba(198,161,75,0.45)]"
+          data-reveal
+        >
+          <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+            <div>
+              <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-[#C6A14B]">
+                Operating Company
+              </p>
+              <h3 className="mt-3 font-serif text-[28px] md:text-[32px] leading-[1.15] tracking-[-0.01em] text-[#ECE7DC]">
+                CubaAnalytics
+              </h3>
+              <p className="mt-2 text-[17px] text-[#90917C] leading-[1.6] max-w-[60ch]">
+                Intelligence &amp; advisory for the Cuban transition. Reported from the ground.
+              </p>
+            </div>
+            <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-[#C6A14B] group-hover:translate-x-1 transition-transform">
+              Visit →
+            </span>
+          </div>
+        </a>
+
         <p
           className="mt-10 text-[14px] italic text-[color:var(--muted-foreground)]"
           data-reveal
