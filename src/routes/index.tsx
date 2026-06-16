@@ -1,4 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useRef, useState, type FormEvent, type ReactNode } from "react";
 
 export const Route = createFileRoute("/")({
@@ -131,24 +131,33 @@ function NavMark({ tone = "prado" }: { tone?: "prado" | "ca" }) {
 
 function Nav() {
   const links = [
-    ["Portfolio", "#portfolio"],
-    ["Intelligence", "#intelligence"],
-    ["Approach", "#approach"],
-    ["Contact", "#engage"],
+    ["Portfolio", "#portfolio", false],
+    ["Intelligence", "/cubaanalytics", true],
+    ["Approach", "#approach", false],
+    ["Contact", "#engage", false],
   ] as const;
   return (
     <header className="sticky top-0 z-50 border-b border-[color:var(--border)]" style={{ background: "rgba(242,235,218,0.82)", backdropFilter: "blur(10px)" }}>
       <nav className="mx-auto max-w-[1280px] px-6 md:px-10 h-16 md:h-[72px] flex items-center justify-between">
         <NavMark />
         <ul className="hidden md:flex items-center gap-9">
-          {links.map(([label, href]) => (
+          {links.map(([label, href, isRoute]) => (
             <li key={href}>
-              <a
-                href={href}
-                className="mono-label text-[11px] text-[color:var(--prado-green)] hover:text-[color:var(--brass)] transition-colors"
-              >
-                {label}
-              </a>
+              {isRoute ? (
+                <Link
+                  to={href}
+                  className="mono-label text-[11px] text-[color:var(--prado-green)] hover:text-[color:var(--brass)] transition-colors"
+                >
+                  {label}
+                </Link>
+              ) : (
+                <a
+                  href={href}
+                  className="mono-label text-[11px] text-[color:var(--prado-green)] hover:text-[color:var(--brass)] transition-colors"
+                >
+                  {label}
+                </a>
+              )}
             </li>
           ))}
         </ul>
@@ -236,13 +245,13 @@ function Portfolio() {
               Intelligence & advisory for investors and law firms positioning for the transition.
               Reported from the ground.
             </p>
-            <a
-              href="#intelligence"
+            <Link
+              to="/cubaanalytics"
               className="mt-10 inline-flex items-center mono-label text-[11px] pb-1 border-b"
               style={{ color: "var(--ca-gold-light)", borderColor: "var(--ca-gold)" }}
             >
-              Read the dispatch ↓
-            </a>
+              Read the dispatch →
+            </Link>
           </article>
 
           {/* Strategic Assets */}
