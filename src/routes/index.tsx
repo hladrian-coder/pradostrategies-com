@@ -76,6 +76,14 @@ function Nav() {
           ))}
           <li>
             <a
+              href="/cubaanalytics"
+              className="font-mono text-[11px] uppercase tracking-[0.18em] text-[color:var(--foreground)] hover:text-[color:var(--accent)] transition-colors"
+            >
+              Intelligence
+            </a>
+          </li>
+          <li>
+            <a
               href="#inquire"
               className="font-mono text-[11px] uppercase tracking-[0.18em] px-3 py-1.5 border border-[color:var(--accent)] text-[color:var(--accent)] hover:bg-[color:var(--accent)] hover:text-[color:var(--accent-foreground)] transition-colors"
             >
