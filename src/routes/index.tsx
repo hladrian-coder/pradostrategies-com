@@ -61,7 +61,7 @@ function Nav() {
     <header className="sticky top-0 z-50 bg-[color:var(--background)]/90 backdrop-blur-sm border-b border-[color:var(--border)]">
       <nav className="mx-auto max-w-[1240px] px-6 md:px-10 h-18 flex items-center justify-between">
         <a href="#top">
-          <img src={pradoLogo.url} alt="Prado Strategies" className="h-10 w-auto" />
+          <img src={pradoLogo.url} alt="Prado Strategies" className="h-14 w-auto" />
         </a>
         <ul className="hidden md:flex items-center gap-8">
           {links.slice(0, 3).map(([label, href]) => (
