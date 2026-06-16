@@ -1,20 +1,22 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
-import { useEffect, useRef, useState, type FormEvent, type ReactNode } from "react";
+import { createFileRoute } from "@tanstack/react-router";
+import { useEffect, useRef, useState, type FormEvent } from "react";
+import heroPrado from "@/assets/hero-prado.jpg.asset.json";
+import pradoLogo from "@/assets/prado-logo-transparent.png.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Prado Strategies — Havana / Miami Holding Company" },
+      { title: "Prado Strategies — Premium Cuba Domain Portfolio" },
       {
         name: "description",
         content:
-          "Prado Strategies is a Havana/Miami holding company for the Cuban transition — parent of CubaAnalytics and Strategic Assets.",
+          "A curated portfolio of premium Cuba domain names — the digital infrastructure of the island's reopening. Available to qualified parties.",
       },
-      { property: "og:title", content: "Prado Strategies — Havana / Miami Holding Company" },
+      { property: "og:title", content: "Prado Strategies — Premium Cuba Domain Portfolio" },
       {
         property: "og:description",
         content:
-          "Intelligence and strategic assets for the Cuban transition. Parent of CubaAnalytics and Strategic Assets.",
+          "A curated portfolio of premium Cuba domain names — the digital infrastructure of the island's reopening. Available to qualified parties.",
       },
       { property: "og:url", content: "/" },
     ],
@@ -48,124 +50,44 @@ function useReveal() {
   return ref;
 }
 
-function Lighthouse({
-  className = "",
-  stroke = "currentColor",
-  beam = false,
-  beamColor = "#B0894C",
-}: {
-  className?: string;
-  stroke?: string;
-  beam?: boolean;
-  beamColor?: string;
-}) {
-  // Minimal lighthouse-on-a-fort emblem
-  return (
-    <svg viewBox="0 0 200 240" className={className} aria-hidden="true">
-      {beam && (
-        <g opacity="0.55">
-          <defs>
-            <radialGradient id="beamGlow" cx="50%" cy="22%" r="55%">
-              <stop offset="0%" stopColor={beamColor} stopOpacity="0.55" />
-              <stop offset="60%" stopColor={beamColor} stopOpacity="0.08" />
-              <stop offset="100%" stopColor={beamColor} stopOpacity="0" />
-            </radialGradient>
-            <linearGradient id="beamLeft" x1="100" y1="55" x2="20" y2="120" gradientUnits="userSpaceOnUse">
-              <stop offset="0%" stopColor={beamColor} stopOpacity="0.45" />
-              <stop offset="100%" stopColor={beamColor} stopOpacity="0" />
-            </linearGradient>
-            <linearGradient id="beamRight" x1="100" y1="55" x2="180" y2="120" gradientUnits="userSpaceOnUse">
-              <stop offset="0%" stopColor={beamColor} stopOpacity="0.45" />
-              <stop offset="100%" stopColor={beamColor} stopOpacity="0" />
-            </linearGradient>
-          </defs>
-          <circle cx="100" cy="55" r="80" fill="url(#beamGlow)" />
-          <polygon points="100,55 10,140 10,90" fill="url(#beamLeft)" />
-          <polygon points="100,55 190,140 190,90" fill="url(#beamRight)" />
-        </g>
-      )}
-      <g fill="none" stroke={stroke} strokeWidth="3.5" strokeLinecap="square" strokeLinejoin="miter">
-        {/* lantern roof */}
-        <path d="M100 18 L100 32" />
-        <path d="M82 44 L100 32 L118 44" />
-        {/* lantern room */}
-        <rect x="86" y="44" width="28" height="22" />
-        <line x1="86" y1="55" x2="114" y2="55" />
-        {/* gallery */}
-        <rect x="80" y="66" width="40" height="6" />
-        {/* tower (tapered) */}
-        <path d="M86 72 L82 150 L118 150 L114 72 Z" />
-        <line x1="84" y1="100" x2="116" y2="100" />
-        <line x1="83" y1="125" x2="117" y2="125" />
-        {/* window */}
-        <rect x="95" y="108" width="10" height="14" />
-        {/* fort base */}
-        <path d="M40 150 L40 200 L160 200 L160 150 Z" />
-        {/* crenellations */}
-        <path d="M40 150 L40 142 L52 142 L52 150 M64 150 L64 142 L76 142 L76 150 M88 150 L88 142 L100 142 L100 150 M112 150 L112 142 L124 142 L124 150 M136 150 L136 142 L148 142 L148 150 M160 150 L160 142 L148 142" />
-        {/* fort arch */}
-        <path d="M88 200 L88 178 Q100 168 112 178 L112 200" />
-        {/* ground */}
-        <line x1="20" y1="200" x2="180" y2="200" />
-        <line x1="20" y1="210" x2="180" y2="210" strokeDasharray="4 6" />
-      </g>
-    </svg>
-  );
-}
-
-function NavMark({ tone = "prado" }: { tone?: "prado" | "ca" }) {
-  const color = tone === "prado" ? "var(--prado-green)" : "var(--ca-gold)";
-  const text = tone === "prado" ? "var(--prado-green)" : "var(--ca-bone)";
-  return (
-    <a href="#top" className="flex items-center gap-3 group">
-      <Lighthouse className="h-8 w-auto" stroke={color} />
-      <span
-        className="mono-label text-[11px]"
-        style={{ color: text, letterSpacing: "0.22em" }}
-      >
-        Prado Strategies
-      </span>
-    </a>
-  );
-}
-
 function Nav() {
   const links = [
-    ["Portfolio", "#portfolio", false],
-    ["Intelligence", "/cubaanalytics", true],
-    ["Approach", "#approach", false],
-    ["Contact", "#engage", false],
+    ["Opportunity", "#thesis"],
+    ["Portfolio", "#portfolio"],
+    ["Approach", "#approach"],
+    ["Inquire", "#inquire"],
   ] as const;
   return (
-    <header className="sticky top-0 z-50 border-b border-[color:var(--border)]" style={{ background: "rgba(242,235,218,0.82)", backdropFilter: "blur(10px)" }}>
-      <nav className="mx-auto max-w-[1280px] px-6 md:px-10 h-16 md:h-[72px] flex items-center justify-between">
-        <NavMark />
-        <ul className="hidden md:flex items-center gap-9">
-          {links.map(([label, href, isRoute]) => (
+    <header className="sticky top-0 z-50 bg-[color:var(--background)]/90 backdrop-blur-sm border-b border-[color:var(--border)]">
+      <nav className="mx-auto max-w-[1240px] px-6 md:px-10 h-18 flex items-center justify-between">
+        <a href="#top">
+          <img src={pradoLogo.url} alt="Prado Strategies" className="h-14 w-auto" />
+        </a>
+        <ul className="hidden md:flex items-center gap-8">
+          {links.slice(0, 3).map(([label, href]) => (
             <li key={href}>
-              {isRoute ? (
-                <Link
-                  to={href}
-                  className="mono-label text-[11px] text-[color:var(--prado-green)] hover:text-[color:var(--brass)] transition-colors"
-                >
-                  {label}
-                </Link>
-              ) : (
-                <a
-                  href={href}
-                  className="mono-label text-[11px] text-[color:var(--prado-green)] hover:text-[color:var(--brass)] transition-colors"
-                >
-                  {label}
-                </a>
-              )}
+              <a
+                href={href}
+                className="font-mono text-[11px] uppercase tracking-[0.18em] text-[color:var(--foreground)] hover:text-[color:var(--accent)] transition-colors"
+              >
+                {label}
+              </a>
             </li>
           ))}
+          <li>
+            <a
+              href="#inquire"
+              className="font-mono text-[11px] uppercase tracking-[0.18em] px-3 py-1.5 border border-[color:var(--accent)] text-[color:var(--accent)] hover:bg-[color:var(--accent)] hover:text-[color:var(--accent-foreground)] transition-colors"
+            >
+              Inquire
+            </a>
+          </li>
         </ul>
         <a
-          href="#engage"
-          className="mono-label text-[11px] px-4 py-2 border border-[color:var(--prado-green)] text-[color:var(--prado-green)] hover:bg-[color:var(--prado-green)] hover:text-[color:var(--prado-cream)] transition-colors"
+          href="#inquire"
+          className="md:hidden font-mono text-[11px] uppercase tracking-[0.18em] px-3 py-1.5 border border-[color:var(--accent)] text-[color:var(--accent)]"
         >
-          Request a briefing →
+          Inquire
         </a>
       </nav>
     </header>
@@ -174,43 +96,113 @@ function Nav() {
 
 function Hero() {
   return (
-    <section id="top" className="relative border-b border-[color:var(--border)]">
-      <div className="mx-auto max-w-[1280px] px-6 md:px-10 pt-20 md:pt-28 pb-20 md:pb-28 grid md:grid-cols-[1.25fr_1fr] gap-12 md:gap-16 items-center">
-        <div>
-          <p className="mono-label text-[11px]" style={{ color: "var(--brass)" }} data-reveal>
-            Havana / Miami · Est. for the transition
-          </p>
-          <h1
-            className="mt-10 font-serif text-[44px] sm:text-[64px] md:text-[84px] leading-[1.02] tracking-[-0.02em] text-[color:var(--prado-green)] max-w-[14ch]"
-            data-reveal
+    <section id="top" className="relative isolate border-b border-[color:var(--border)] overflow-hidden">
+      <div className="absolute inset-0 z-0">
+        <img
+          src={heroPrado.url}
+          alt="Paseo del Prado promenade in Havana, Cuba"
+          className="w-full h-full object-cover"
+        />
+        <div
+          className="absolute inset-0"
+          style={{
+            background:
+              "linear-gradient(to bottom, rgba(20,30,28,0.45) 0%, rgba(20,30,28,0.6) 50%, rgba(15,22,20,0.78) 100%)",
+          }}
+        />
+      </div>
+      <div className="relative z-10 mx-auto max-w-[1240px] px-6 md:px-10 pt-24 md:pt-36 pb-20 md:pb-28 text-[#F6F3EC]">
+        <p className="font-mono text-[11px] font-medium uppercase tracking-[0.18em] text-[#F6F3EC]" data-reveal style={{ textShadow: "0 1px 8px rgba(0,0,0,0.6)" }}>
+          Cuban Domains · Holding Company
+        </p>
+        <h1
+          className="mt-8 font-serif text-[44px] sm:text-[64px] md:text-[88px] leading-[1.02] tracking-[-0.02em] max-w-[14ch] text-[#F6F3EC]"
+          style={{ textShadow: "0 2px 24px rgba(0,0,0,0.45)" }}
+          data-reveal
+        >
+          The names a new Cuba will be built on.
+        </h1>
+        <p
+          className="mt-10 measure text-[19px] leading-[1.6] text-[#E8E3D5]"
+          data-reveal
+        >
+          Prado Strategies holds a curated portfolio of premium Cuba domain names — the digital
+          infrastructure of the island's eventual reopening. Acquired early, held with intent, and
+          available to qualified parties.
+        </p>
+        <div className="mt-10 flex flex-wrap items-center gap-6" data-reveal>
+          <a
+            href="#inquire"
+            className="inline-flex items-center px-6 py-3 font-mono text-[11px] uppercase tracking-[0.18em] transition-colors"
+            style={{ backgroundColor: "var(--brass)", color: "#1C1A17" }}
+            onMouseEnter={(e) => (e.currentTarget.style.backgroundColor = "#8E6B2E")}
+            onMouseLeave={(e) => (e.currentTarget.style.backgroundColor = "var(--brass)")}
           >
-            Positioned before the door{" "}
-            <em className="italic font-medium" style={{ color: "var(--prado-green-mid)" }}>
-              opens.
-            </em>
-          </h1>
-          <p
-            className="mt-10 max-w-[60ch] text-[20px] leading-[1.55] text-[color:var(--prado-green)]/85"
-            data-reveal
+            Inquire about the portfolio
+          </a>
+          <a
+            href="#thesis"
+            className="font-body text-[15px] text-[#F6F3EC] border-b border-[#F6F3EC] hover:text-[color:var(--brass)] hover:border-[color:var(--brass)] transition-colors"
           >
-            A holding company for the Cuban transition — intelligence and strategic assets,
-            built on a decade of relationships on the island.
-          </p>
-          <p
-            className="mt-12 mono-label text-[11px]"
-            style={{ color: "var(--brass)" }}
-            data-reveal
-          >
-            23.1136° N, 82.3666° W · Faro del Morro
+            Read the opportunity →
+          </a>
+        </div>
+      </div>
+      <div className="relative z-10 border-t border-[color:var(--border)]/30">
+        <div className="mx-auto max-w-[1240px] px-6 md:px-10 py-5">
+          <p className="font-mono text-[10px] uppercase tracking-[0.24em] text-[#C9C3B2]">
+            Aviation · Airports · Maritime · Arrival Infrastructure
           </p>
         </div>
-        <div className="relative flex justify-center md:justify-end" data-reveal>
-          <Lighthouse
-            className="w-[280px] md:w-[400px] h-auto"
-            stroke="var(--prado-green)"
-            beam
-            beamColor="#B0894C"
-          />
+      </div>
+    </section>
+  );
+}
+
+function Thesis() {
+  const points = [
+    {
+      lead: "A market frozen in time, on the edge of thaw.",
+      body: "Cuba is the last major closed market in the Western Hemisphere — ninety miles from the United States, with a diaspora of over two million concentrated in Florida. Every shift in U.S. policy moves the timeline. The question has never been if the market opens, but when — and who is positioned when it does.",
+    },
+    {
+      lead: "The first economy to move will be arrival.",
+      body: "When markets open, capital and people arrive before anything else is built. Airports, private aviation, ground services, and marinas are the first infrastructure to matter — and the digital front doors to that infrastructure are finite. Most were never registered with intent. We registered the ones that were.",
+    },
+    {
+      lead: "Digital real estate is claimed once.",
+      body: "A premium category domain is a deeded asset: there is exactly one havanainternationalairport.com. Unlike a brand, it cannot be out-competed or rebuilt — only acquired. The window to assemble a coherent position closes the moment the market's attention turns to Cuba.",
+    },
+  ];
+  return (
+    <section id="thesis" className="border-b border-[color:var(--border)]">
+      <div className="mx-auto max-w-[1240px] px-6 md:px-10 py-24 md:py-32">
+        <p className="eyebrow" data-reveal>
+          The Opportunity
+        </p>
+        <h2
+          className="mt-6 font-serif text-[40px] md:text-[60px] leading-[1.05] tracking-[-0.015em] max-w-[16ch]"
+          data-reveal
+        >
+          Why Cuba. Why now.
+        </h2>
+        <div className="mt-16 md:mt-20 grid gap-12 md:gap-16">
+          {points.map((p, i) => (
+            <div
+              key={i}
+              className="pt-10 border-t border-[color:var(--border)]"
+              data-reveal
+            >
+              <div className="measure">
+                <h3 className="font-serif text-[26px] md:text-[30px] leading-[1.2] tracking-[-0.01em] text-[color:var(--foreground)]">
+                  {p.lead}
+                </h3>
+                <p className="mt-5 text-[18px] text-[color:var(--muted-foreground)] leading-[1.7]">
+                  {p.body}
+                </p>
+              </div>
+            </div>
+          ))}
         </div>
       </div>
     </section>
@@ -218,330 +210,322 @@ function Hero() {
 }
 
 function Portfolio() {
+  const cats = [
+    {
+      title: "Airports & Gateways",
+      body: "The primary international entry points and VIP-terminal services — the highest-intent search targets in any normalized travel market. The names travelers, transfer operators, and media reach for first.",
+      asset: "havanainternationalairport.com",
+    },
+    {
+      title: "Private Aviation",
+      body: "Executive aviation, FBO, and flight-support assets built on the naming conventions of the global private-jet industry — the sector that moves first when borders soften and the names a future operator would rather own than work around.",
+      asset: "havanajetcenter.com",
+    },
+    {
+      title: "Maritime",
+      body: "Marina and coastal assets in Cuba's most strategically positioned harbors and dive coasts — scarce names tied to a sector that foreign capital pursues early in any transition.",
+      asset: "cienfuegosmarina.com",
+    },
+  ];
   return (
-    <section id="portfolio" className="border-b border-[color:var(--border)]">
-      <div className="mx-auto max-w-[1280px] px-6 md:px-10 py-24 md:py-32">
-        <p className="mono-label text-[11px]" style={{ color: "var(--brass)" }} data-reveal>
-          § Portfolio
+    <section id="portfolio" className="border-b border-[color:var(--border)] bg-[color:var(--background-alt)]">
+      <div className="mx-auto max-w-[1240px] px-6 md:px-10 py-24 md:py-32">
+        <p className="eyebrow" data-reveal>
+          The Portfolio
         </p>
-        <h2 className="mt-6 font-serif text-[40px] md:text-[64px] leading-[1.04] tracking-[-0.02em] text-[color:var(--prado-green)]" data-reveal>
-          The portfolio.
+        <h2
+          className="mt-6 font-serif text-[40px] md:text-[60px] leading-[1.05] tracking-[-0.015em] max-w-[18ch]"
+          data-reveal
+        >
+          A focused position in the arrival economy.
         </h2>
+        <p
+          className="mt-8 measure text-[19px] text-[color:var(--muted-foreground)]"
+          data-reveal
+        >
+          Not a speculative pile of thousands of names — a deliberate, concentrated portfolio across
+          the sectors that open first.
+        </p>
 
-        <div className="mt-16 md:mt-20 grid md:grid-cols-2 gap-6 md:gap-8">
-          {/* CubaAnalytics — highlighted */}
-          <article
-            className="relative p-10 md:p-12 transition-transform duration-300 hover:-translate-y-1"
-            style={{ background: "var(--prado-green)", color: "var(--prado-cream)" }}
-            data-reveal
-          >
-            <p className="mono-label text-[11px]" style={{ color: "var(--ca-gold-light)" }}>
-              § 01 · Division
-            </p>
-            <h3 className="mt-6 font-serif text-[36px] md:text-[42px] leading-[1.05] tracking-[-0.015em]" style={{ color: "var(--prado-cream)" }}>
-              CubaAnalytics
-            </h3>
-            <p className="mt-5 text-[17px] leading-[1.6]" style={{ color: "var(--prado-cream)", opacity: 0.85 }}>
-              Intelligence & advisory for investors and law firms positioning for the transition.
-              Reported from the ground.
-            </p>
-            <Link
-              to="/cubaanalytics"
-              className="mt-10 inline-flex items-center mono-label text-[11px] pb-1 border-b"
-              style={{ color: "var(--ca-gold-light)", borderColor: "var(--ca-gold)" }}
+        <div className="mt-16 md:mt-20 grid md:grid-cols-3 gap-px bg-[color:var(--border)] border border-[color:var(--border)]">
+          {cats.map((c, i) => (
+            <article
+              key={i}
+              className="group bg-[color:var(--background)] p-8 md:p-10 flex flex-col relative transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_18px_40px_-24px_rgba(31,77,68,0.45)]"
+              data-reveal
             >
-              Read the dispatch →
-            </Link>
-          </article>
+              <h3 className="font-serif text-[28px] md:text-[32px] leading-[1.15] tracking-[-0.01em]">
+                {c.title}
+              </h3>
+              <p className="mt-5 text-[17px] text-[color:var(--muted-foreground)] leading-[1.65] flex-1">
+                {c.body}
+              </p>
+              <div className="mt-8 pt-6 border-t border-[color:var(--border)]">
+                <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-[color:var(--muted-foreground)]">
+                  Representative Asset
+                </p>
+                <p className="mt-2 font-mono text-[14px] text-[color:var(--accent)] break-all">
+                  {c.asset}
+                </p>
+              </div>
+              <span className="pointer-events-none absolute left-0 bottom-0 h-[2px] w-0 bg-[color:var(--accent)] transition-all duration-300 group-hover:w-full" />
+            </article>
+          ))}
+        </div>
 
-          {/* Strategic Assets */}
-          <article
-            className="relative p-10 md:p-12 border border-[color:var(--border)] bg-[color:var(--prado-cream-soft)] transition-transform duration-300 hover:-translate-y-1"
-            data-reveal
-          >
-            <p className="mono-label text-[11px]" style={{ color: "var(--brass)" }}>
-              § 02 · Holdings
-            </p>
-            <h3 className="mt-6 font-serif text-[36px] md:text-[42px] leading-[1.05] tracking-[-0.015em] text-[color:var(--prado-green)]">
-              Strategic Assets
-            </h3>
-            <p className="mt-5 text-[17px] leading-[1.6] text-[color:var(--prado-green)]/80">
-              A curated portfolio of premium Cuba aviation, maritime, and brand domains —
-              one owner per name, ever.
-            </p>
-            <a
-              href="#engage"
-              className="mt-10 inline-flex items-center mono-label text-[11px] pb-1 border-b"
-              style={{ color: "var(--prado-green)", borderColor: "var(--brass)" }}
-            >
-              Inquire →
-            </a>
-          </article>
+        <p
+          className="mt-10 text-[14px] italic text-[color:var(--muted-foreground)]"
+          data-reveal
+        >
+          The full portfolio schedule is shared with qualified parties under inquiry.
+        </p>
+      </div>
+    </section>
+  );
+}
+
+function Figures() {
+  const figs = [
+    { n: "2M+", l: "Cuban diaspora in the U.S." },
+    { n: "90 mi", l: "Florida to Havana" },
+    { n: "1 of 1", l: "Per premium domain" },
+    { n: "10 yrs+", l: "Operator experience behind the portfolio" },
+  ];
+  return (
+    <section className="border-b border-[color:var(--border)] bg-[color:var(--accent)]">
+      <div className="mx-auto max-w-[1240px] px-6 md:px-10 py-16 md:py-20">
+        <div className="grid grid-cols-2 md:grid-cols-4 divide-x divide-[#F6F3EC]/15">
+          {figs.map((f, i) => (
+            <div key={i} className="px-4 md:px-8 first:pl-0 py-4" data-reveal>
+              <div
+                className="font-serif text-[48px] md:text-[68px] leading-none tracking-[-0.02em]"
+                style={{ color: "var(--brass)" }}
+              >
+                {f.n}
+              </div>
+              <div className="mt-4 font-mono text-[10px] uppercase tracking-[0.2em] text-[#E8E3D5] max-w-[22ch]">
+                {f.l}
+              </div>
+            </div>
+          ))}
         </div>
       </div>
     </section>
   );
 }
 
-function CapabilityCard({ title, body }: { title: string; body: string }) {
+function Edge() {
   return (
-    <div data-reveal className="group">
-      <div className="h-[2px] w-10 mb-5" style={{ background: "var(--ca-gold)" }} />
-      <h4 className="font-serif text-[22px] md:text-[24px] leading-[1.15] font-semibold" style={{ color: "var(--ca-bone)" }}>
-        {title}
-      </h4>
-      <p className="mt-3 text-[15.5px] leading-[1.6]" style={{ color: "var(--ca-muted)" }}>
-        {body}
-      </p>
-    </div>
-  );
-}
-
-function CaSectionLabel({ children, num }: { children: ReactNode; num: string }) {
-  return (
-    <p className="mono-label text-[11px]" style={{ color: "var(--ca-gold)" }} data-reveal>
-      § {num} · {children}
-    </p>
-  );
-}
-
-function CubaAnalytics() {
-  const [email, setEmail] = useState("");
-  const [subscribed, setSubscribed] = useState(false);
-
-  const capabilities = [
-    ["Political Risk Intelligence", "Real-time scenario analysis across collapse, negotiated transition, and gradual reform — reported, not speculated."],
-    ["Market Entry Strategy", "Post-transition roadmaps built on decade-long relationships. When doors open, you'll know who to call."],
-    ["Regulatory & Compliance", "OFAC expertise, sanctions monitoring, and transition-period guidance through Cuba's regulatory maze."],
-    ["Crisis Monitoring", "Weekly briefings on political, economic, and emigration developments you can't get anywhere else."],
-    ["Network Access & Brokerage", "Direct introductions to entrepreneurs, emigrants, and Miami networks positioned for post-transition deals."],
-    ["Asset Due Diligence", "On-ground evaluation of properties and partnerships using access unavailable through traditional channels."],
-  ] as const;
-
-  const approach = [
-    ["Primary-source reporting", "Every claim sourced to operators on the ground, not wire copy."],
-    ["Scenario discipline", "Three transition pathways, tracked with falsifiable indicators."],
-    ["Operator-grade outputs", "Briefings written for decision-makers, not for citation counts."],
-  ] as const;
-
-  return (
-    <section
-      id="intelligence"
-      className="relative overflow-hidden"
-      style={{ background: "var(--ca-black)", color: "var(--ca-bone)" }}
-    >
-      {/* gold glow */}
-      <div
-        aria-hidden
-        className="pointer-events-none absolute inset-x-0 top-0 h-[500px]"
-        style={{
-          background:
-            "radial-gradient(ellipse 70% 60% at 50% 0%, rgba(198,161,75,0.22) 0%, rgba(198,161,75,0.06) 40%, transparent 75%)",
-        }}
-      />
-      {/* top hairline */}
-      <div className="absolute inset-x-0 top-0 h-px" style={{ background: "linear-gradient(to right, transparent, rgba(198,161,75,0.6), transparent)" }} />
-
-      <div className="relative mx-auto max-w-[1280px] px-6 md:px-10 pt-20 md:pt-28 pb-24 md:pb-32">
-        {/* Header row */}
-        <div className="flex flex-wrap items-center justify-between gap-4" data-reveal>
-          <p className="mono-label text-[11px]" style={{ color: "var(--ca-gold)" }}>
-            Dispatch № 001 · Havana / Miami
-          </p>
-          <p className="mono-label text-[11px]" style={{ color: "var(--ca-muted)" }}>
-            A Prado Strategies company
+    <section className="border-b border-[color:var(--border)]">
+      <div className="mx-auto max-w-[1240px] px-6 md:px-10 py-24 md:py-32 grid md:grid-cols-[200px_1fr] gap-12">
+        <div>
+          <p className="eyebrow" data-reveal>
+            The Edge
           </p>
         </div>
-
-        <div className="mt-14 md:mt-20 grid md:grid-cols-[1.5fr_1fr] gap-12 md:gap-16 items-end">
-          <h2
-            className="font-serif text-[40px] sm:text-[56px] md:text-[72px] leading-[1.02] tracking-[-0.02em]"
-            style={{ color: "#FFFFFF" }}
-            data-reveal
-          >
-            When Cuba changes, you'll need more than a think-tank report.
+        <div className="measure" data-reveal>
+          <h2 className="font-serif text-[36px] md:text-[52px] leading-[1.08] tracking-[-0.015em]">
+            Built by an operator, not a speculator.
           </h2>
-          <div data-reveal>
-            <div className="font-serif text-[88px] md:text-[120px] leading-none tracking-[-0.03em]" style={{ color: "var(--ca-gold)" }}>
-              10+
-            </div>
-            <p className="mt-3 mono-label text-[11px]" style={{ color: "var(--ca-muted)" }}>
-              Years on the island
-            </p>
-          </div>
-        </div>
-
-        <p
-          className="mt-12 max-w-[68ch] text-[19px] leading-[1.6]"
-          style={{ color: "var(--ca-bone)", opacity: 0.85 }}
-          data-reveal
-        >
-          Cuba's next chapter will be written by those who saw it coming. We provide intelligence
-          and advisory services for investors, law firms, and corporations positioning for the
-          transition — reported from the ground, not paraphrased from a desk.
-        </p>
-
-        {/* Capabilities */}
-        <div className="mt-24 md:mt-32">
-          <CaSectionLabel num="A">Capabilities</CaSectionLabel>
-          <h3
-            className="mt-6 font-serif text-[34px] md:text-[48px] leading-[1.05] tracking-[-0.02em] max-w-[24ch]"
-            style={{ color: "var(--ca-bone)" }}
-            data-reveal
-          >
-            Six interlocking practices. One operating thesis.
-          </h3>
-          <div className="mt-14 grid sm:grid-cols-2 md:grid-cols-3 gap-x-10 gap-y-12 md:gap-y-14">
-            {capabilities.map(([t, b]) => (
-              <CapabilityCard key={t} title={t} body={b} />
-            ))}
-          </div>
-        </div>
-
-        {/* Approach */}
-        <div id="approach" className="mt-24 md:mt-32">
-          <CaSectionLabel num="B">Approach</CaSectionLabel>
-          <h3
-            className="mt-6 font-serif text-[34px] md:text-[48px] leading-[1.05] tracking-[-0.02em] max-w-[26ch]"
-            style={{ color: "var(--ca-bone)" }}
-            data-reveal
-          >
-            Reported from the island. Not paraphrased from a desk.
-          </h3>
-          <div className="mt-14 grid md:grid-cols-3 gap-10 md:gap-12">
-            {approach.map(([t, b]) => (
-              <div key={t} data-reveal>
-                <div className="h-[2px] w-10 mb-5" style={{ background: "var(--ca-gold)" }} />
-                <h4 className="font-serif text-[22px] md:text-[24px] font-semibold" style={{ color: "var(--ca-bone)" }}>
-                  {t}
-                </h4>
-                <p className="mt-3 text-[15.5px] leading-[1.6]" style={{ color: "var(--ca-muted)" }}>
-                  {b}
-                </p>
-              </div>
-            ))}
-          </div>
-        </div>
-
-        {/* Weekly Dispatch */}
-        <div className="mt-24 md:mt-32 border-t border-b py-14 md:py-16" style={{ borderColor: "rgba(198,161,75,0.25)" }}>
-          <CaSectionLabel num="C">Weekly dispatch</CaSectionLabel>
-          <div className="mt-6 grid md:grid-cols-[1.2fr_1fr] gap-10 items-end">
-            <div>
-              <h3 className="font-serif text-[30px] md:text-[40px] leading-[1.08] tracking-[-0.02em]" style={{ color: "var(--ca-bone)" }} data-reveal>
-                Stay ahead of the transition curve.
-              </h3>
-              <p className="mt-4 text-[17px]" style={{ color: "var(--ca-muted)" }} data-reveal>
-                Timely intelligence delivered to a small list of operators, attorneys, and investors.
-              </p>
-            </div>
-            <form
-              onSubmit={(e: FormEvent<HTMLFormElement>) => {
-                e.preventDefault();
-                if (email) setSubscribed(true);
-              }}
-              className="flex flex-col gap-3"
-              data-reveal
-            >
-              <div className="flex border-b" style={{ borderColor: "var(--ca-gold)" }}>
-                <input
-                  type="email"
-                  required
-                  placeholder="you@firm.com"
-                  value={email}
-                  onChange={(e) => setEmail(e.target.value)}
-                  className="flex-1 bg-transparent py-3 text-[16px] outline-none placeholder:opacity-50"
-                  style={{ color: "var(--ca-bone)" }}
-                />
-                <button
-                  type="submit"
-                  className="mono-label text-[11px] px-5"
-                  style={{ color: "var(--ca-black)", background: "var(--ca-gold)" }}
-                >
-                  {subscribed ? "Subscribed" : "Subscribe"}
-                </button>
-              </div>
-              <p className="mono-label text-[10px]" style={{ color: "var(--ca-muted)" }}>
-                Vetted readership · No spam · Unsubscribe anytime
-              </p>
-            </form>
-          </div>
-        </div>
-
-        {/* Engage */}
-        <div id="engage" className="mt-24 md:mt-32">
-          <CaSectionLabel num="D">Engage</CaSectionLabel>
-          <h3
-            className="mt-6 font-serif text-[34px] md:text-[52px] leading-[1.04] tracking-[-0.02em]"
-            style={{ color: "var(--ca-bone)" }}
-            data-reveal
-          >
-            For when the stakes are real.
-          </h3>
-          <p className="mt-6 max-w-[60ch] text-[18px] leading-[1.6]" style={{ color: "var(--ca-muted)" }} data-reveal>
-            Confidential engagements only. Tell us the decision you're trying to make — we respond
-            within two business days with scope, references, and terms.
+          <p className="mt-8 text-[19px] text-[color:var(--muted-foreground)] leading-[1.7]">
+            This portfolio was assembled by a Miami-based operator with more than a decade inside
+            the U.S.–Cuba corridor — in compliant travel operations, VIP arrival logistics, and the
+            diaspora economy that links the two shores. The names were chosen from inside the
+            market, by someone who knows exactly which doors a reopening Cuba will need first. That
+            is the difference between a strategic position and a warehouse of guesses.
           </p>
-          <div className="mt-10 flex flex-wrap items-center gap-8" data-reveal>
-            <a
-              href="mailto:contact@cubaanalytics.com"
-              className="mono-label text-[11px] px-7 py-3.5 transition-opacity hover:opacity-90"
-              style={{ background: "var(--ca-gold)", color: "var(--ca-black)" }}
-            >
-              Secure channel →
-            </a>
-            <a
-              href="mailto:contact@cubaanalytics.com"
-              className="font-serif text-[18px] italic border-b"
-              style={{ color: "var(--ca-bone)", borderColor: "var(--ca-gold)" }}
-            >
-              contact@cubaanalytics.com
-            </a>
-          </div>
         </div>
       </div>
+    </section>
+  );
+}
 
-      {/* bottom hairline */}
-      <div className="absolute inset-x-0 bottom-0 h-px" style={{ background: "linear-gradient(to right, transparent, rgba(198,161,75,0.5), transparent)" }} />
+function Approach() {
+  const steps = [
+    {
+      n: "01",
+      h: "Inquire.",
+      body: "Tell us which category or asset interests you and the nature of your interest.",
+    },
+    {
+      n: "02",
+      h: "Evaluate.",
+      body: "We share the relevant portfolio details and discuss structure — outright acquisition, option, or partnership.",
+    },
+    {
+      n: "03",
+      h: "Transact.",
+      body: "Clean transfer through a recognized escrow, fully documented and compliant.",
+    },
+  ];
+  return (
+    <section id="approach" className="border-b border-[color:var(--border)] bg-[color:var(--background-alt)]">
+      <div className="mx-auto max-w-[1240px] px-6 md:px-10 py-24 md:py-32">
+        <p className="eyebrow" data-reveal>
+          Approach
+        </p>
+        <h2
+          className="mt-6 font-serif text-[40px] md:text-[60px] leading-[1.05] tracking-[-0.015em]"
+          data-reveal
+        >
+          How acquisition works.
+        </h2>
+        <ol className="mt-16 grid md:grid-cols-3 gap-px bg-[color:var(--border)] border border-[color:var(--border)]">
+          {steps.map((s) => (
+            <li
+              key={s.n}
+              className="bg-[color:var(--background)] p-8 md:p-10"
+              data-reveal
+            >
+              <h3 className="font-serif text-[26px] tracking-[-0.01em]">{s.h}</h3>
+              <p className="mt-3 text-[17px] text-[color:var(--muted-foreground)] leading-[1.6]">
+                {s.body}
+              </p>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </section>
+  );
+}
+
+function Compliance() {
+  return (
+    <section className="border-b border-[color:var(--border)]">
+      <div className="mx-auto max-w-[1240px] px-6 md:px-10 py-20 md:py-24 grid md:grid-cols-[200px_1fr] gap-12">
+        <div>
+          <p className="eyebrow" data-reveal>
+            Compliance
+          </p>
+        </div>
+        <p
+          className="measure text-[18px] text-[color:var(--muted-foreground)] leading-[1.7]"
+          data-reveal
+        >
+          Prado Strategies holds and transfers domain names — lawful assets under U.S.
+          jurisdiction. The portfolio is held as a long-term position and is not engaged in any
+          restricted Cuban transactions. All dealings are conducted in compliance with U.S. law.
+        </p>
+      </div>
+    </section>
+  );
+}
+
+function Inquire() {
+  const [sent, setSent] = useState(false);
+  function onSubmit(e: FormEvent<HTMLFormElement>) {
+    e.preventDefault();
+    const f = new FormData(e.currentTarget);
+    const body = `Name: ${f.get("name")}%0AOrganization: ${f.get("org")}%0AEmail: ${f.get("email")}%0AArea of interest: ${f.get("area")}%0A%0A${f.get("message")}`;
+    window.location.href = `mailto:info@royalpalmelite.com?subject=Portfolio%20Inquiry&body=${body}`;
+    setSent(true);
+  }
+  const field =
+    "w-full bg-transparent border-b border-[color:var(--border)] py-3 text-[16px] text-[color:var(--foreground)] focus:outline-none focus:border-[color:var(--accent)] transition-colors";
+  const label = "font-mono text-[10px] uppercase tracking-[0.2em] text-[color:var(--muted-foreground)]";
+  return (
+    <section id="inquire" className="border-b border-[color:var(--border)] bg-[color:var(--background-alt)]">
+      <div className="mx-auto max-w-[1240px] px-6 md:px-10 py-24 md:py-32 grid md:grid-cols-[1fr_1.2fr] gap-16">
+        <div>
+          <p className="eyebrow" data-reveal>
+            Inquire
+          </p>
+          <h2
+            className="mt-6 font-serif text-[40px] md:text-[56px] leading-[1.05] tracking-[-0.015em]"
+            data-reveal
+          >
+            Begin a conversation.
+          </h2>
+          <p
+            className="mt-8 measure text-[18px] text-[color:var(--muted-foreground)] leading-[1.7]"
+            data-reveal
+          >
+            Acquisition and partnership inquiries are received in confidence and answered
+            personally.
+          </p>
+          <p className="mt-6 text-[13px] italic text-[color:var(--muted-foreground)]" data-reveal>
+            Prado Strategies is a sub-brand of Royal Palm Elite Services.
+          </p>
+          <a
+            href="mailto:info@royalpalmelite.com"
+            className="mt-8 inline-block font-mono text-[13px] text-[color:var(--accent)] hover:opacity-80 transition-opacity"
+            data-reveal
+          >
+            info@royalpalmelite.com
+          </a>
+        </div>
+        <form onSubmit={onSubmit} className="space-y-8" data-reveal>
+          <div className="grid sm:grid-cols-2 gap-8">
+            <div>
+              <label htmlFor="inquire-name" className={label}>Name</label>
+              <input id="inquire-name" name="name" required className={field} />
+            </div>
+            <div>
+              <label htmlFor="inquire-org" className={label}>Organization</label>
+              <input id="inquire-org" name="org" className={field} />
+            </div>
+          </div>
+          <div>
+            <label htmlFor="inquire-email" className={label}>Email</label>
+            <input id="inquire-email" name="email" type="email" required className={field} />
+          </div>
+          <div>
+            <label htmlFor="inquire-area" className={label}>Area of interest</label>
+            <select id="inquire-area" name="area" defaultValue="" className={field}>
+              <option value="" disabled>Select…</option>
+              <option>Airports & Gateways</option>
+              <option>Private Aviation</option>
+              <option>Maritime</option>
+              <option>Full Portfolio</option>
+              <option>Partnership</option>
+            </select>
+          </div>
+          <div>
+            <label htmlFor="inquire-message" className={label}>Message</label>
+            <textarea id="inquire-message" name="message" rows={4} className={field} />
+          </div>
+          <button
+            type="submit"
+            className="inline-flex items-center bg-[color:var(--accent)] text-[color:var(--accent-foreground)] px-8 py-3.5 font-mono text-[11px] uppercase tracking-[0.18em] hover:opacity-90 transition-opacity"
+          >
+            {sent ? "Opening email…" : "Send inquiry"}
+          </button>
+        </form>
+      </div>
     </section>
   );
 }
 
 function Footer() {
   return (
-    <footer style={{ background: "var(--prado-green)", color: "var(--prado-cream)" }}>
-      <div className="mx-auto max-w-[1280px] px-6 md:px-10 py-16 grid md:grid-cols-3 gap-12 items-start">
-        <div className="min-w-0 flex items-center gap-3">
-          <Lighthouse className="h-9 w-auto" stroke="var(--prado-cream)" />
-          <span className="mono-label text-[11px]" style={{ color: "var(--prado-cream)", letterSpacing: "0.22em" }}>
-            Prado Strategies
-          </span>
+    <footer>
+      <div className="mx-auto max-w-[1240px] px-6 md:px-10 py-14 grid md:grid-cols-3 gap-12 items-start">
+        <div className="min-w-0">
+          <img src={pradoLogo.url} alt="Prado Strategies" className="h-14 w-auto" />
+          <p className="mt-3 font-mono text-[11px] uppercase tracking-[0.18em] text-[color:var(--muted-foreground)]">
+            © 2026 Prado Strategies · Miami, Florida
+          </p>
         </div>
-        <ul className="flex flex-wrap gap-x-8 gap-y-3">
+        <p className="italic text-[14px] text-[color:var(--muted-foreground)] min-w-0">
+          A private holding company. All assets held in compliance with U.S. law.
+        </p>
+        <ul className="flex flex-wrap md:justify-end gap-x-6 gap-y-3 min-w-0">
           {[
+            ["Opportunity", "#thesis"],
             ["Portfolio", "#portfolio"],
-            ["CubaAnalytics", "#intelligence"],
-            ["Contact", "#engage"],
+            ["Approach", "#approach"],
+            ["Inquire", "#inquire"],
           ].map(([l, h]) => (
             <li key={h}>
               <a
                 href={h}
-                className="mono-label text-[11px] hover:text-[color:var(--ca-gold-light)] transition-colors"
-                style={{ color: "var(--prado-cream)" }}
+                className="font-mono text-[10px] uppercase tracking-[0.2em] text-[color:var(--muted-foreground)] hover:text-[color:var(--accent)]"
               >
                 {l}
               </a>
             </li>
           ))}
         </ul>
-        <div className="md:text-right space-y-2">
-          <p className="mono-label text-[10px]" style={{ color: "var(--prado-cream)", opacity: 0.7 }}>
-            © 2026 Prado Strategies — Coral Gables, FL
-          </p>
-          <p className="mono-label text-[10px]" style={{ color: "var(--prado-cream)", opacity: 0.55 }}>
-            CubaAnalytics · Strategic Assets
-          </p>
-        </div>
       </div>
     </footer>
   );
@@ -550,12 +534,17 @@ function Footer() {
 function Index() {
   const ref = useReveal();
   return (
-    <div ref={ref} className="min-h-screen">
+    <div ref={ref} className="min-h-screen bg-[color:var(--background)] text-[color:var(--foreground)]">
       <Nav />
       <main>
         <Hero />
+        <Thesis />
         <Portfolio />
-        <CubaAnalytics />
+        <Figures />
+        <Edge />
+        <Approach />
+        <Compliance />
+        <Inquire />
       </main>
       <Footer />
     </div>
