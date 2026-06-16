@@ -12,23 +12,43 @@
   --color-accent: var(--accent);
   --color-accent-foreground: var(--accent-foreground);
   --color-brass: var(--brass);
-  --color-ink: var(--foreground);
-  --color-paper: var(--background);
-  --font-serif: "Cormorant Garamond", "Libre Caslon Text", Georgia, serif;
-  --font-body: "Source Serif 4", Georgia, serif;
-  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+  --color-prado-green: var(--prado-green);
+  --color-prado-green-mid: var(--prado-green-mid);
+  --color-prado-cream: var(--prado-cream);
+  --color-prado-cream-soft: var(--prado-cream-soft);
+  --color-ca-black: var(--ca-black);
+  --color-ca-panel: var(--ca-panel);
+  --color-ca-gold: var(--ca-gold);
+  --color-ca-gold-light: var(--ca-gold-light);
+  --color-ca-bone: var(--ca-bone);
+  --color-ca-muted: var(--ca-muted);
+  --font-serif: "EB Garamond", Georgia, serif;
+  --font-body: "EB Garamond", Georgia, serif;
+  --font-mono: "Space Mono", ui-monospace, monospace;
 }
 
 :root {
-  --background: #F6F3EC;
-  --background-alt: #EDE8DC;
-  --foreground: #1C1A17;
-  --muted: #EDE8DC;
-  --muted-foreground: #5C5A52;
-  --border: #D6CFBE;
-  --accent: #1F4D44;
-  --accent-foreground: #F6F3EC;
-  --brass: #A8823C;
+  --prado-green: #1B3A2E;
+  --prado-green-mid: #24503D;
+  --prado-cream: #F2EBDA;
+  --prado-cream-soft: #E7DFC9;
+  --brass: #B0894C;
+
+  --ca-black: #0E100C;
+  --ca-panel: #161812;
+  --ca-gold: #C6A14B;
+  --ca-gold-light: #DCC07C;
+  --ca-bone: #ECE7DC;
+  --ca-muted: #90917C;
+
+  --background: var(--prado-cream);
+  --background-alt: var(--prado-cream-soft);
+  --foreground: var(--prado-green);
+  --muted: var(--prado-cream-soft);
+  --muted-foreground: #5A6358;
+  --border: #D9D0B8;
+  --accent: var(--prado-green);
+  --accent-foreground: var(--prado-cream);
 }
 
 @layer base {
@@ -43,51 +63,42 @@
     color: var(--color-foreground);
     font-family: var(--font-body);
     font-size: 18px;
-    line-height: 1.65;
+    line-height: 1.55;
     -webkit-font-smoothing: antialiased;
     font-feature-settings: "kern", "liga";
   }
   h1, h2, h3, h4 {
     font-family: var(--font-serif);
     font-weight: 500;
-    letter-spacing: -0.01em;
+    letter-spacing: -0.015em;
+    line-height: 1.05;
     color: var(--foreground);
+  }
+  :focus-visible {
+    outline: 2px solid var(--brass);
+    outline-offset: 3px;
   }
 }
 
-@utility eyebrow {
+@utility mono-label {
   font-family: var(--font-mono);
   font-size: 11px;
-  font-weight: 500;
-  letter-spacing: 0.18em;
+  font-weight: 400;
+  letter-spacing: 0.2em;
   text-transform: uppercase;
-  color: var(--brass);
-}
-
-@utility hairline {
-  border-top: 1px solid var(--border);
-}
-
-@utility measure {
-  max-width: 680px;
-}
-
-@utility link-ox {
-  color: var(--accent);
-  text-decoration: none;
-  border-bottom: 1px solid transparent;
-  transition: border-color 200ms ease;
-}
-@utility link-ox-hover {
-  &:hover { border-bottom-color: var(--accent); }
 }
 
 @utility reveal {
   opacity: 0;
-  transform: translateY(12px);
-  transition: opacity 900ms ease, transform 900ms ease;
+  transform: translateY(14px);
+  transition: opacity 800ms ease, transform 800ms ease;
 }
 @utility reveal-in {
   opacity: 1;
   transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .reveal, .reveal-in { opacity: 1 !important; transform: none !important; transition: none !important; }
 }
