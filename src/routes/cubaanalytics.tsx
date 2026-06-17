@@ -203,7 +203,7 @@ function CubaAnalytics() {
             >
               ← Prado Strategies
             </a>
-            <Eyebrow muted>A Prado Strategies Company</Eyebrow>
+            <Eyebrow muted>A sub brand of Royal Palm Elite Services</Eyebrow>
           </div>
         </div>
 
@@ -220,7 +220,7 @@ function CubaAnalytics() {
             }}
           >
             <Eyebrow>Dispatch № 001 · Havana / Miami</Eyebrow>
-            <Eyebrow muted>A Prado Strategies Company</Eyebrow>
+            <Eyebrow muted>A sub brand of Royal Palm Elite Services</Eyebrow>
           </div>
 
           <h1
@@ -468,7 +468,7 @@ function CubaAnalytics() {
 
             <div data-ca-reveal style={{ marginTop: "40px" }}>
               <a
-                href="mailto:contact@cubaanalytics.com"
+                href="mailto:info@royalpalmelite.com"
                 style={{
                   display: "inline-block",
                   backgroundColor: COLORS.gold,
@@ -488,7 +488,7 @@ function CubaAnalytics() {
               </a>
               <div style={{ marginTop: "20px" }}>
                 <a
-                  href="mailto:contact@cubaanalytics.com"
+                  href="mailto:info@royalpalmelite.com"
                   style={{
                     fontFamily: FONT_MONO,
                     fontSize: "13px",
@@ -498,7 +498,7 @@ function CubaAnalytics() {
                     paddingBottom: "2px",
                   }}
                 >
-                  contact@cubaanalytics.com
+                  info@royalpalmelite.com
                 </a>
               </div>
             </div>

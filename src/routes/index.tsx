@@ -79,7 +79,7 @@ function Nav() {
               href="/cubaanalytics"
               className="font-mono text-[11px] uppercase tracking-[0.18em] text-[color:var(--foreground)] hover:text-[color:var(--accent)] transition-colors"
             >
-              Intelligence
+              Advisory
             </a>
           </li>
           <li>
@@ -295,7 +295,7 @@ function Portfolio() {
                 CubaAnalytics
               </h3>
               <p className="mt-2 text-[17px] text-[#90917C] leading-[1.6] max-w-[60ch]">
-                Intelligence &amp; advisory for the Cuban transition. Reported from the ground.
+                Advisory for the Cuban transition. Reported from the ground.
               </p>
             </div>
             <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-[#C6A14B] group-hover:translate-x-1 transition-transform">
