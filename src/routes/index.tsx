@@ -79,7 +79,7 @@ function Nav() {
               href="/cubaanalytics"
               className="font-mono text-[11px] uppercase tracking-[0.18em] text-[color:var(--foreground)] hover:text-[color:var(--accent)] transition-colors"
             >
-              Intelligence
+              Advisory
             </a>
           </li>
           <li>
