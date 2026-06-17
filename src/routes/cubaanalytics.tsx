@@ -484,7 +484,7 @@ function CubaAnalytics() {
                 onMouseEnter={(e) => (e.currentTarget.style.backgroundColor = COLORS.goldLight)}
                 onMouseLeave={(e) => (e.currentTarget.style.backgroundColor = COLORS.gold)}
               >
-                Secure channel →
+                Start a conversation →
               </a>
               <div style={{ marginTop: "20px" }}>
                 <a
