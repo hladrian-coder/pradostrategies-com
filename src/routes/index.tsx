@@ -399,7 +399,7 @@ function Approach() {
           className="mt-6 font-serif text-[40px] md:text-[60px] leading-[1.05] tracking-[-0.015em]"
           data-reveal
         >
-          How acquisition works.
+          How it works.
         </h2>
         <ol className="mt-16 grid md:grid-cols-3 gap-px bg-[color:var(--border)] border border-[color:var(--border)]">
           {steps.map((s) => (
