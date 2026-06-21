@@ -381,7 +381,7 @@ function Approach() {
     {
       n: "02",
       h: "Evaluate.",
-      body: "We share the relevant portfolio details and discuss structure — outright acquisition, option, or partnership.",
+      body: "We share the relevant portfolio details and discuss structure — outright acquisition, long-term license, option, or partnership.",
     },
     {
       n: "03",
@@ -471,7 +471,7 @@ function Inquire() {
             className="mt-8 measure text-[18px] text-[color:var(--muted-foreground)] leading-[1.7]"
             data-reveal
           >
-            Acquisition and partnership inquiries are received in confidence and answered
+            Acquisition, license, and partnership inquiries are received in confidence and answered
             personally.
           </p>
           <p className="mt-6 text-[13px] italic text-[color:var(--muted-foreground)]" data-reveal>
@@ -508,6 +508,8 @@ function Inquire() {
               <option>Private Aviation</option>
               <option>Maritime</option>
               <option>Full Portfolio</option>
+              <option>Acquisition</option>
+              <option>License / long-term lease</option>
               <option>Partnership</option>
             </select>
           </div>
