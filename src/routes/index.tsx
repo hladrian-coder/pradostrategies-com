@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import heroPrado from "@/assets/hero-prado.jpg.asset.json";
-import pradoLogo from "@/assets/prado-logo-horizontal.png.asset.json";
+import pradoLogo from "@/assets/prado-strategies-horizontal.png.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -534,7 +534,7 @@ function Footer() {
     <footer>
       <div className="mx-auto max-w-[1240px] px-6 md:px-10 py-14 grid md:grid-cols-3 gap-12 items-start">
         <div className="min-w-0">
-          <img src={pradoLogo.url} alt="Prado Strategies" className="h-10 w-auto" />
+          <img src={pradoLogo.url} alt="Prado Strategies" className="h-14 w-auto" />
           <p className="mt-3 font-mono text-[11px] uppercase tracking-[0.18em] text-[color:var(--muted-foreground)]">
             © 2026 Prado Strategies · Miami, Florida
           </p>
