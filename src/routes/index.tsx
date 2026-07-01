@@ -59,9 +59,9 @@ function Nav() {
   ] as const;
   return (
     <header className="sticky top-0 z-50 bg-[color:var(--background)]/90 backdrop-blur-sm border-b border-[color:var(--border)]">
-      <nav className="mx-auto max-w-[1240px] px-6 md:px-10 h-20 flex items-center justify-between">
+      <nav className="mx-auto max-w-[1240px] px-6 md:px-10 h-24 flex items-center justify-between">
         <a href="#top" className="flex items-center">
-          <img src={pradoLogo.url} alt="Prado Strategies" className="h-16 w-auto" />
+          <img src={pradoLogo.url} alt="Prado Strategies" className="h-20 w-auto" />
         </a>
         <ul className="hidden md:flex items-center gap-8">
           {links.slice(0, 3).map(([label, href]) => (
@@ -534,7 +534,7 @@ function Footer() {
     <footer>
       <div className="mx-auto max-w-[1240px] px-6 md:px-10 py-14 grid md:grid-cols-3 gap-12 items-start">
         <div className="min-w-0">
-          <img src={pradoLogo.url} alt="Prado Strategies" className="h-14 w-auto" />
+          <img src={pradoLogo.url} alt="Prado Strategies" className="h-20 w-auto" />
           <p className="mt-3 font-mono text-[11px] uppercase tracking-[0.18em] text-[color:var(--muted-foreground)]">
             © 2026 Prado Strategies · Miami, Florida
           </p>
