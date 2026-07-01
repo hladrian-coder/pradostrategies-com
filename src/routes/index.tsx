@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import heroPrado from "@/assets/hero-prado.jpg.asset.json";
-import pradoLogo from "@/assets/prado-seal-logo-v2.png.asset.json";
+import pradoLogo from "@/assets/prado-logo-horizontal.png.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -59,9 +59,9 @@ function Nav() {
   ] as const;
   return (
     <header className="sticky top-0 z-50 bg-[color:var(--background)]/90 backdrop-blur-sm border-b border-[color:var(--border)]">
-      <nav className="mx-auto max-w-[1240px] px-6 md:px-10 h-28 flex items-center justify-between">
+      <nav className="mx-auto max-w-[1240px] px-6 md:px-10 h-16 flex items-center justify-between">
         <a href="#top" className="flex items-center">
-          <img src={pradoLogo.url} alt="Prado Strategies" className="h-28 w-auto" />
+          <img src={pradoLogo.url} alt="Prado Strategies" className="h-12 w-auto" />
         </a>
         <ul className="hidden md:flex items-center gap-8">
           {links.slice(0, 3).map(([label, href]) => (
@@ -534,7 +534,7 @@ function Footer() {
     <footer>
       <div className="mx-auto max-w-[1240px] px-6 md:px-10 py-14 grid md:grid-cols-3 gap-12 items-start">
         <div className="min-w-0">
-          <img src={pradoLogo.url} alt="Prado Strategies" className="h-28 w-auto" />
+          <img src={pradoLogo.url} alt="Prado Strategies" className="h-10 w-auto" />
           <p className="mt-3 font-mono text-[11px] uppercase tracking-[0.18em] text-[color:var(--muted-foreground)]">
             © 2026 Prado Strategies · Miami, Florida
           </p>
