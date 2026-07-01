@@ -468,7 +468,7 @@ function CubaAnalytics() {
 
             <div data-ca-reveal style={{ marginTop: "40px" }}>
               <a
-                href="mailto:info@royalpalmelite.com"
+                href="mailto:contact@pradostrategies.com"
                 style={{
                   display: "inline-block",
                   backgroundColor: COLORS.gold,
@@ -488,7 +488,7 @@ function CubaAnalytics() {
               </a>
               <div style={{ marginTop: "20px" }}>
                 <a
-                  href="mailto:info@royalpalmelite.com"
+                  href="mailto:contact@pradostrategies.com"
                   style={{
                     fontFamily: FONT_MONO,
                     fontSize: "13px",
@@ -498,7 +498,7 @@ function CubaAnalytics() {
                     paddingBottom: "2px",
                   }}
                 >
-                  info@royalpalmelite.com
+                  contact@pradostrategies.com
                 </a>
               </div>
             </div>

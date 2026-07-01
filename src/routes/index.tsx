@@ -12,13 +12,13 @@ export const Route = createFileRoute("/")({
         content:
           "A curated portfolio of premium Cuba domain names — the digital infrastructure of the island's reopening. Available to qualified parties.",
       },
-      { property: "og:title", content: "Prado Strategies — Premium Cuba Domain Portfolio" },
+      { property: "og:title", content: "Prado Strategies — Strategic Digital Assets for Cuba's Arrival Economy" },
       {
         property: "og:description",
         content:
-          "A curated portfolio of premium Cuba domain names — the digital infrastructure of the island's reopening. Available to qualified parties.",
+          "A private holding company positioned across airports, private aviation, and maritime infrastructure naming assets for a post-normalization Cuba.",
       },
-      { property: "og:url", content: "/" },
+      { property: "og:url", content: "https://pradostrategies.com" },
     ],
     links: [{ rel: "canonical", href: "/" }],
   }),
@@ -223,16 +223,17 @@ function Portfolio() {
       title: "Airports & Gateways",
       body: "The primary international entry points and VIP-terminal services — the highest-intent search targets in any normalized travel market. The names travelers, transfer operators, and media reach for first.",
       asset: "havanainternationalairport.com",
+      flagship: true,
     },
     {
       title: "Private Aviation",
       body: "Executive aviation, FBO, and flight-support assets built on the naming conventions of the global private-jet industry — the sector that moves first when borders soften and the names a future operator would rather own than work around.",
-      asset: "havanajetcenter.com",
+      asset: null,
     },
     {
-      title: "Maritime",
+      title: "Maritime & Coastal",
       body: "Marina and coastal assets in Cuba's most strategically positioned harbors and dive coasts — scarce names tied to a sector that foreign capital pursues early in any transition.",
-      asset: "cienfuegosmarina.com",
+      asset: null,
     },
   ];
   return (
@@ -270,10 +271,10 @@ function Portfolio() {
               </p>
               <div className="mt-8 pt-6 border-t border-[color:var(--border)]">
                 <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-[color:var(--muted-foreground)]">
-                  Representative Asset
+                  {c.flagship ? "Representative Asset" : c.title}
                 </p>
                 <p className="mt-2 font-mono text-[14px] text-[color:var(--accent)] break-all">
-                  {c.asset}
+                  {c.flagship ? c.asset : "Portfolio assets shared under inquiry."}
                 </p>
               </div>
               <span className="pointer-events-none absolute left-0 bottom-0 h-[2px] w-0 bg-[color:var(--accent)] transition-all duration-300 group-hover:w-full" />
@@ -448,7 +449,7 @@ function Inquire() {
     e.preventDefault();
     const f = new FormData(e.currentTarget);
     const body = `Name: ${f.get("name")}%0AOrganization: ${f.get("org")}%0AEmail: ${f.get("email")}%0AArea of interest: ${f.get("area")}%0A%0A${f.get("message")}`;
-    window.location.href = `mailto:info@royalpalmelite.com?subject=Portfolio%20Inquiry&body=${body}`;
+    window.location.href = `mailto:contact@pradostrategies.com?subject=Portfolio%20Inquiry&body=${body}`;
     setSent(true);
   }
   const field =
@@ -478,11 +479,11 @@ function Inquire() {
             Prado Strategies is a sub-brand of Royal Palm Elite Services.
           </p>
           <a
-            href="mailto:info@royalpalmelite.com"
+            href="mailto:contact@pradostrategies.com"
             className="mt-8 inline-block font-mono text-[13px] text-[color:var(--accent)] hover:opacity-80 transition-opacity"
             data-reveal
           >
-            info@royalpalmelite.com
+            contact@pradostrategies.com
           </a>
         </div>
         <form onSubmit={onSubmit} className="space-y-8" data-reveal>
