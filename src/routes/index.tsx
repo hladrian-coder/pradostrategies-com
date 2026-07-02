@@ -479,9 +479,6 @@ function Inquire() {
             Acquisition, license, and partnership inquiries are received in confidence and answered
             personally.
           </p>
-          <p className="mt-6 text-[13px] italic text-[color:var(--muted-foreground)]" data-reveal>
-            Prado Strategies is a sub-brand of Royal Palm Elite Services.
-          </p>
           <a
             href="mailto:contact@pradostrategies.com"
             className="mt-8 inline-block font-mono text-[13px] text-[color:var(--accent)] hover:opacity-80 transition-opacity"
