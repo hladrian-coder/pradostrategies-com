@@ -203,7 +203,7 @@ function CubaAnalytics() {
             >
               ← Prado Strategies
             </a>
-            <Eyebrow muted>A sub brand of Royal Palm Elite Services</Eyebrow>
+            <Eyebrow muted>Prado Strategies is a trade name of Royal Palm Elite Services LLC</Eyebrow>
           </div>
         </div>
 
