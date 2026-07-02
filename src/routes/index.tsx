@@ -62,10 +62,10 @@ function Nav() {
       <nav className="mx-auto max-w-[1240px] px-6 md:px-10 h-24 flex items-center justify-between">
         <a href="#top" className="flex items-center">
           <img
-            src={pradoLogo.url}
+            src="/prado-logo-transparent.png"
             alt="Prado Strategies"
-            className="h-20 w-auto"
-            style={{ imageRendering: '-webkit-optimize-contrast' }}
+            className="h-24 w-auto"
+            style={{ filter: 'drop-shadow(0 1px 2px rgba(0,0,0,0.08))' }}
           />
         </a>
         <ul className="hidden md:flex items-center gap-8">
