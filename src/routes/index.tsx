@@ -59,12 +59,12 @@ function Nav() {
   ] as const;
   return (
     <header className="sticky top-0 z-50 bg-[color:var(--background)]/90 backdrop-blur-sm border-b border-[color:var(--border)]">
-      <nav className="mx-auto max-w-[1240px] px-6 md:px-10 h-28 flex items-center justify-between">
-        <a href="#top" className="flex items-center">
+      <nav className="mx-auto max-w-[1240px] px-4 sm:px-6 md:px-10 h-16 md:h-28 flex items-center justify-between gap-4">
+        <a href="#top" className="flex items-center min-w-0">
           <img
             src="/__l5e/assets-v1/67a581c7-e40e-43d6-9182-e0d2a630fe2a/prado-logo-header-tight.png"
             alt="Prado Strategies"
-            className="h-24 w-auto"
+            className="h-12 md:h-24 w-auto"
           />
         </a>
         <ul className="hidden md:flex items-center gap-8">
