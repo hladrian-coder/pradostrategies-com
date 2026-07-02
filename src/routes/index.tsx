@@ -64,7 +64,7 @@ function Nav() {
           <img
             src="/__l5e/assets-v1/67a581c7-e40e-43d6-9182-e0d2a630fe2a/prado-logo-header-tight.png"
             alt="Prado Strategies"
-            className="h-16 md:h-24 w-auto"
+            className="h-16 md:h-28 w-auto"
           />
         </a>
         <ul className="hidden md:flex items-center gap-8">
