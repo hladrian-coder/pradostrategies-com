@@ -544,6 +544,9 @@ function Footer() {
           <p className="mt-3 font-mono text-[11px] uppercase tracking-[0.18em] text-[color:var(--muted-foreground)]">
             © 2026 Prado Strategies · Miami, Florida
           </p>
+          <p className="mt-1 font-mono text-[10px] tracking-[0.12em] text-[color:var(--muted-foreground)]">
+            Prado Strategies is a trade name of Royal Palm Elite Services LLC, Miami, Florida.
+          </p>
         </div>
         <p className="italic text-[14px] text-[color:var(--muted-foreground)] min-w-0">
           A private holding company. All assets held in compliance with U.S. law.
