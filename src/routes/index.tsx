@@ -62,10 +62,9 @@ function Nav() {
       <nav className="mx-auto max-w-[1240px] px-6 md:px-10 h-28 flex items-center justify-between">
         <a href="#top" className="flex items-center">
           <img
-            src="/prado-logo-transparent.png"
+            src="/__l5e/assets-v1/67a581c7-e40e-43d6-9182-e0d2a630fe2a/prado-logo-header-tight.png"
             alt="Prado Strategies"
             className="h-24 w-auto"
-            style={{ filter: 'drop-shadow(0 1px 2px rgba(0,0,0,0.08))' }}
           />
         </a>
         <ul className="hidden md:flex items-center gap-8">
@@ -541,10 +540,9 @@ function Footer() {
       <div className="mx-auto max-w-[1240px] px-6 md:px-10 py-14 grid md:grid-cols-3 gap-12 items-start">
         <div className="min-w-0">
           <img
-            src="/prado-logo-transparent.png"
+            src="/__l5e/assets-v1/67a581c7-e40e-43d6-9182-e0d2a630fe2a/prado-logo-header-tight.png"
             alt="Prado Strategies"
             className="h-20 w-auto"
-            style={{ filter: 'drop-shadow(0 1px 2px rgba(0,0,0,0.08))' }}
           />
           <p className="mt-3 font-mono text-[11px] uppercase tracking-[0.18em] text-[color:var(--muted-foreground)]">
             © 2026 Prado Strategies · Miami, Florida
