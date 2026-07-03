@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "sdk_version": "0.20.0",
+  "path": "/mcp",
+  "auth": {
+    "type": "none"
+  },
+  "mcp": {
+    "server": {
+      "name": "prado-strategies-mcp",
+      "version": "0.1.0",
+      "title": "Prado Strategies"
+    },
+    "tools": [
+      {
+        "name": "about_prado_strategies",
+        "title": "About Prado Strategies",
+        "description": "Return a summary of Prado Strategies: who they are, what they hold, and how to inquire.",
+        "annotations": {
+          "readOnlyHint": true,
+          "idempotentHint": true,
+          "openWorldHint": false
+        },
+        "inputSchema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "properties": {}
+        },
+        "outputSchema": null
+      },
+      {
+        "name": "inquiry_contact",
+        "title": "Inquiry contact",
+        "description": "Return the confidential inquiry contact details for Prado Strategies.",
+        "annotations": {
+          "readOnlyHint": true,
+          "idempotentHint": true,
+          "openWorldHint": false
+        },
+        "inputSchema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "properties": {
+            "topic": {
+              "description": "Optional topic or domain of interest to include in the reply.",
+              "type": "string"
+            }
+          }
+        },
+        "outputSchema": null
+      }
+    ]
+  }
+}
