@@ -203,7 +203,6 @@ function CubaAnalytics() {
             >
               ← Prado Strategies
             </a>
-            <Eyebrow muted>Prado Strategies is a trade name of Royal Palm Elite Services LLC</Eyebrow>
           </div>
         </div>
 
@@ -220,7 +219,7 @@ function CubaAnalytics() {
             }}
           >
             <Eyebrow>Dispatch № 001 · Havana / Miami</Eyebrow>
-            <Eyebrow muted>Prado Strategies is a trade name of Royal Palm Elite Services LLC</Eyebrow>
+            
           </div>
 
           <h1
