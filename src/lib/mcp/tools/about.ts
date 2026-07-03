@@ -13,7 +13,7 @@ export default defineTool({
       {
         type: "text",
         text: [
-          "Prado Strategies (Miami, Florida)."
+          "Prado Strategies (Miami, Florida).",
           "It holds a private portfolio of premium Cuba-focused domain names — digital infrastructure positioned for a post-normalization Cuba across airports, private aviation, and maritime naming assets.",
           "Confidential inquiries are answered personally at contact@pradostrategies.com.",
           "Website: https://pradostrategies.com",
