@@ -57,6 +57,14 @@ function MaritimePage() {
                 ← Back to the portfolio
               </a>
             </div>
+            <p className="mt-12 text-[13px] text-[color:var(--muted-foreground)]">
+              See also:
+              <a href="/portfolio/airports" className="border-b border-[color:var(--border)] hover:text-[color:var(--accent)] hover:border-[color:var(--accent)] transition-colors">Airports &amp; Gateways</a>
+              <span aria-hidden="true"> · </span>
+              <a href="/portfolio/private-aviation" className="border-b border-[color:var(--border)] hover:text-[color:var(--accent)] hover:border-[color:var(--accent)] transition-colors">Private Aviation</a>
+              <span aria-hidden="true"> · </span>
+              <a href="/approach" className="border-b border-[color:var(--border)] hover:text-[color:var(--accent)] hover:border-[color:var(--accent)] transition-colors">How it works</a>
+            </p>
           </div>
         </section>
       </main>
