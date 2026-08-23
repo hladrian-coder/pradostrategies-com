@@ -55,6 +55,12 @@ export function SiteNav({ homeAnchors = false }: { homeAnchors?: boolean }) {
   );
 }
 
+export const SOCIALS: readonly [string, string][] = [
+  ["LinkedIn", "https://www.linkedin.com/company/pradostrategies"],
+  ["X", "https://x.com/pradostrategies"],
+  ["Instagram", "https://www.instagram.com/pradostrategies"],
+];
+
 export function SiteFooter({ homeAnchors = false }: { homeAnchors?: boolean }) {
   const links: readonly [string, string][] = [
     ["Opportunity", homeAnchors ? "#thesis" : "/#thesis"],
@@ -75,9 +81,26 @@ export function SiteFooter({ homeAnchors = false }: { homeAnchors?: boolean }) {
             © 2026 Prado Strategies · Miami, Florida
           </p>
         </div>
-        <p className="italic text-[14px] text-[color:var(--muted-foreground)] min-w-0">
-          A private holding company. All assets held in compliance with U.S. law.
-        </p>
+        <div className="min-w-0">
+          <p className="italic text-[14px] text-[color:var(--muted-foreground)]">
+            A private holding company. All assets held in compliance with U.S. law.
+          </p>
+          <ul className="mt-5 flex flex-wrap gap-x-5 gap-y-2">
+            {SOCIALS.map(([l, h]) => (
+              <li key={h}>
+                <a
+                  href={h}
+                  rel="me noopener noreferrer"
+                  target="_blank"
+                  className="font-mono text-[10px] uppercase tracking-[0.2em] text-[color:var(--muted-foreground)] hover:text-[color:var(--accent)]"
+                >
+                  {l}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+
         <ul className="flex flex-wrap md:justify-end gap-x-6 gap-y-3 min-w-0">
           {links.map(([l, h]) => (
             <li key={h}>

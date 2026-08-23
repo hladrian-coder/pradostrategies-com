@@ -35,6 +35,11 @@ export const Route = createFileRoute("/")({
           description:
             "A private holding company positioned across airports, private aviation, and maritime infrastructure naming assets for a post-normalization Cuba.",
           email: "contact@pradostrategies.com",
+          sameAs: [
+            "https://www.linkedin.com/company/pradostrategies",
+            "https://x.com/pradostrategies",
+            "https://www.instagram.com/pradostrategies",
+          ],
           address: {
             "@type": "PostalAddress",
             addressLocality: "Miami",
