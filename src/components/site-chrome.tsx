@@ -55,6 +55,12 @@ export function SiteNav({ homeAnchors = false }: { homeAnchors?: boolean }) {
   );
 }
 
+export const SOCIALS: readonly [string, string][] = [
+  ["LinkedIn", "https://www.linkedin.com/company/pradostrategies"],
+  ["X", "https://x.com/pradostrategies"],
+  ["Instagram", "https://www.instagram.com/pradostrategies"],
+];
+
 export function SiteFooter({ homeAnchors = false }: { homeAnchors?: boolean }) {
   const links: readonly [string, string][] = [
     ["Opportunity", homeAnchors ? "#thesis" : "/#thesis"],
