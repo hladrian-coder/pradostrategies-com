@@ -19,9 +19,31 @@ export const Route = createFileRoute("/")({
         content:
           "A private holding company positioned across airports, private aviation, and maritime infrastructure naming assets for a post-normalization Cuba.",
       },
-      { property: "og:url", content: "https://pradostrategies.com" },
+      { property: "og:url", content: "https://pradostrategies.com/" },
+      { property: "og:type", content: "website" },
     ],
-    links: [{ rel: "canonical", href: "/" }],
+    links: [{ rel: "canonical", href: "https://pradostrategies.com/" }],
+    scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          name: "Prado Strategies",
+          url: "https://pradostrategies.com",
+          logo: "https://pradostrategies.com/__l5e/assets-v1/67a581c7-e40e-43d6-9182-e0d2a630fe2a/prado-logo-header-tight.png",
+          description:
+            "A private holding company positioned across airports, private aviation, and maritime infrastructure naming assets for a post-normalization Cuba.",
+          email: "contact@pradostrategies.com",
+          address: {
+            "@type": "PostalAddress",
+            addressLocality: "Miami",
+            addressRegion: "FL",
+            addressCountry: "US",
+          },
+        }),
+      },
+    ],
   }),
   component: Index,
 });
