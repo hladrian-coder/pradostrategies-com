@@ -395,6 +395,13 @@ function Approach() {
             </li>
           ))}
         </ol>
+        <a
+          href="/approach"
+          className="mt-10 inline-block font-mono text-[11px] uppercase tracking-[0.18em] text-[color:var(--accent)] border-b border-[color:var(--accent)] hover:opacity-80 transition-opacity"
+          data-reveal
+        >
+          Read more about the process →
+        </a>
       </div>
     </section>
   );
