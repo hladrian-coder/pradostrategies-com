@@ -86,30 +86,31 @@ function Hero() {
         <img
           src={heroPrado.url}
           alt="Paseo del Prado promenade in Havana, Cuba"
-          className="w-full h-full object-cover opacity-20 grayscale"
+          className="w-full h-full object-cover opacity-25 grayscale"
         />
         <div className="absolute inset-0 bg-[color:var(--background)]/55" />
         <div className="absolute inset-0 light-field" />
       </div>
-      <div className="relative z-10 mx-auto w-full max-w-[900px] px-6 md:px-10 py-24 md:py-32 text-center">
-        <p className="mx-auto w-fit rounded-full border border-[color:var(--border)] bg-[color:var(--background)]/60 px-4 py-2 font-mono text-[10px] font-medium uppercase tracking-[0.18em] text-[color:var(--muted-foreground)] backdrop-blur-md" data-reveal>
+      <div className="relative z-10 mx-auto w-full max-w-[1180px] px-6 md:px-10 py-24 md:py-32">
+        <div className="md:ml-[8%] max-w-[780px] border-l border-[color:var(--accent)]/60 pl-5 md:pl-10">
+        <p className="w-fit font-mono text-[10px] font-medium uppercase tracking-[0.18em] text-[color:var(--brass)]" data-reveal>
           Cuban Domains · Holding Company
         </p>
         <h1
-          className="mx-auto mt-8 max-w-[14ch] font-serif text-[48px] sm:text-[68px] md:text-[82px] leading-[0.98] text-[color:var(--foreground)]"
+          className="mt-8 max-w-[14ch] font-serif text-[48px] sm:text-[68px] md:text-[82px] leading-[0.98] text-[color:var(--foreground)]"
           data-reveal
         >
           The names a new <em className="text-[color:var(--accent)]">Cuba</em> will be built on.
         </h1>
         <p
-          className="mx-auto mt-8 measure text-[18px] leading-[1.65] text-[color:var(--muted-foreground)]"
+          className="mt-8 measure text-[18px] leading-[1.65] text-[color:var(--muted-foreground)]"
           data-reveal
         >
           Prado Strategies holds a curated portfolio of premium Cuba domain names — the digital
           infrastructure of the island's eventual reopening. Acquired early, held with intent, and
           available to qualified parties.
         </p>
-        <div className="mt-10 flex flex-wrap items-center justify-center gap-5" data-reveal>
+        <div className="mt-10 flex flex-wrap items-center gap-5" data-reveal>
           <a
             href="#inquire"
             className="inline-flex items-center rounded-md border border-[color:var(--accent)]/60 bg-[color:var(--accent)]/10 px-6 py-3 font-mono text-[11px] uppercase tracking-[0.18em] text-[color:var(--foreground)] transition-colors hover:bg-[color:var(--accent)] hover:text-[color:var(--accent-foreground)]"
@@ -122,6 +123,7 @@ function Hero() {
           >
             Read the opportunity →
           </a>
+        </div>
         </div>
       </div>
       <div className="relative z-10 border-t border-[color:var(--border)]">
