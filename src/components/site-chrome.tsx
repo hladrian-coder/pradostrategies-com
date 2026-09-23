@@ -22,7 +22,7 @@ export function SiteNav({ homeAnchors = false }: { homeAnchors?: boolean }) {
     <header className="sticky top-0 z-50 bg-[color:var(--background)]/80 backdrop-blur-xl border-b border-[color:var(--border)]">
       <nav className="mx-auto max-w-[1180px] px-4 sm:px-6 md:px-10 h-20 flex items-center justify-between gap-4">
         <a href="/" className="flex items-center min-w-0">
-          <img src={LOGO} alt="Prado Strategies" className="h-14 md:h-16 w-auto brightness-0 invert opacity-90" />
+          <img src={LOGO} alt="Prado Strategies" className="h-14 md:h-16 w-auto" />
         </a>
         <ul className="hidden md:flex items-center gap-8">
           {links.map(([label, href]) => (
@@ -76,7 +76,7 @@ export function SiteFooter({ homeAnchors = false }: { homeAnchors?: boolean }) {
     <footer className="bg-[color:var(--background)] border-t border-[color:var(--border)]">
       <div className="mx-auto max-w-[1180px] px-6 md:px-10 py-16 grid md:grid-cols-3 gap-12 items-start">
         <div className="min-w-0">
-          <img src={LOGO} alt="Prado Strategies" className="h-16 w-auto brightness-0 invert opacity-90" />
+          <img src={LOGO} alt="Prado Strategies" className="h-16 w-auto" />
           <p className="mt-3 font-mono text-[11px] uppercase tracking-[0.18em] text-[color:var(--muted-foreground)]">
             © 2026 Prado Strategies · Miami, Florida
           </p>
