@@ -81,61 +81,52 @@ function useReveal() {
 
 function Hero() {
   return (
-    <section id="top" className="relative isolate border-b border-[color:var(--border)] overflow-hidden">
+    <section id="top" className="relative isolate min-h-[calc(100svh-5rem)] border-b border-[color:var(--border)] overflow-hidden template-grid flex flex-col justify-center">
       <div className="absolute inset-0 z-0">
         <img
           src={heroPrado.url}
           alt="Paseo del Prado promenade in Havana, Cuba"
-          className="w-full h-full object-cover"
+          className="w-full h-full object-cover opacity-20 grayscale"
         />
-        <div
-          className="absolute inset-0"
-          style={{
-            background:
-              "linear-gradient(to bottom, rgba(20,30,28,0.45) 0%, rgba(20,30,28,0.6) 50%, rgba(15,22,20,0.78) 100%)",
-          }}
-        />
+        <div className="absolute inset-0 bg-[color:var(--background)]/55" />
+        <div className="absolute inset-0 light-field" />
       </div>
-      <div className="relative z-10 mx-auto max-w-[1240px] px-6 md:px-10 pt-24 md:pt-36 pb-20 md:pb-28 text-[#F6F3EC]">
-        <p className="font-mono text-[11px] font-medium uppercase tracking-[0.18em] text-[#F6F3EC]" data-reveal style={{ textShadow: "0 1px 8px rgba(0,0,0,0.6)" }}>
+      <div className="relative z-10 mx-auto w-full max-w-[900px] px-6 md:px-10 py-24 md:py-32 text-center">
+        <p className="mx-auto w-fit rounded-full border border-[color:var(--border)] bg-[color:var(--background)]/60 px-4 py-2 font-mono text-[10px] font-medium uppercase tracking-[0.18em] text-[color:var(--muted-foreground)] backdrop-blur-md" data-reveal>
           Cuban Domains · Holding Company
         </p>
         <h1
-          className="mt-8 font-serif text-[44px] sm:text-[64px] md:text-[88px] leading-[1.02] tracking-[-0.02em] max-w-[14ch] text-[#F6F3EC]"
-          style={{ textShadow: "0 2px 24px rgba(0,0,0,0.45)" }}
+          className="mx-auto mt-8 max-w-[14ch] font-serif text-[48px] sm:text-[68px] md:text-[82px] leading-[0.98] text-[color:var(--foreground)]"
           data-reveal
         >
-          The names a new Cuba will be built on.
+          The names a new <em className="text-[color:var(--accent)]">Cuba</em> will be built on.
         </h1>
         <p
-          className="mt-10 measure text-[19px] leading-[1.6] text-[#E8E3D5]"
+          className="mx-auto mt-8 measure text-[18px] leading-[1.65] text-[color:var(--muted-foreground)]"
           data-reveal
         >
           Prado Strategies holds a curated portfolio of premium Cuba domain names — the digital
           infrastructure of the island's eventual reopening. Acquired early, held with intent, and
           available to qualified parties.
         </p>
-        <div className="mt-10 flex flex-wrap items-center gap-6" data-reveal>
+        <div className="mt-10 flex flex-wrap items-center justify-center gap-5" data-reveal>
           <a
             href="#inquire"
-            className="inline-flex items-center px-6 py-3 font-mono text-[11px] uppercase tracking-[0.18em] transition-colors"
-            style={{ backgroundColor: "var(--brass)", color: "#1C1A17" }}
-            onMouseEnter={(e) => (e.currentTarget.style.backgroundColor = "#8E6B2E")}
-            onMouseLeave={(e) => (e.currentTarget.style.backgroundColor = "var(--brass)")}
+            className="inline-flex items-center rounded-md border border-[color:var(--accent)]/60 bg-[color:var(--accent)]/10 px-6 py-3 font-mono text-[11px] uppercase tracking-[0.18em] text-[color:var(--foreground)] transition-colors hover:bg-[color:var(--accent)] hover:text-[color:var(--accent-foreground)]"
           >
             Inquire about the portfolio
           </a>
           <a
             href="#thesis"
-            className="font-body text-[15px] text-[#F6F3EC] border-b border-[#F6F3EC] hover:text-[color:var(--brass)] hover:border-[color:var(--brass)] transition-colors"
+            className="font-body text-[15px] text-[color:var(--muted-foreground)] border-b border-[color:var(--border)] hover:text-[color:var(--foreground)] transition-colors"
           >
             Read the opportunity →
           </a>
         </div>
       </div>
-      <div className="relative z-10 border-t border-[color:var(--border)]/30">
-        <div className="mx-auto max-w-[1240px] px-6 md:px-10 py-5">
-          <p className="font-mono text-[10px] uppercase tracking-[0.24em] text-[#C9C3B2]">
+      <div className="relative z-10 border-t border-[color:var(--border)]">
+        <div className="mx-auto max-w-[1180px] px-6 md:px-10 py-5 text-center">
+          <p className="font-mono text-[10px] uppercase tracking-[0.24em] text-[color:var(--muted-foreground)]">
             Aviation · Airports · Maritime · Arrival Infrastructure
           </p>
         </div>
@@ -161,7 +152,7 @@ function Thesis() {
   ];
   return (
     <section id="thesis" className="border-b border-[color:var(--border)]">
-      <div className="mx-auto max-w-[1240px] px-6 md:px-10 py-24 md:py-32">
+      <div className="mx-auto max-w-[1180px] px-6 md:px-10 py-24 md:py-32">
         <p className="eyebrow" data-reveal>
           The Opportunity
         </p>
@@ -171,11 +162,11 @@ function Thesis() {
         >
           Why Cuba. Why now.
         </h2>
-        <div className="mt-16 md:mt-20 grid gap-12 md:gap-16">
+        <div className="mt-16 md:mt-20 grid gap-3 md:grid-cols-3">
           {points.map((p, i) => (
             <div
               key={i}
-              className="pt-10 border-t border-[color:var(--border)]"
+              className="template-panel rounded-lg p-7 md:p-8"
               data-reveal
             >
               <div className="measure">
@@ -215,7 +206,7 @@ function Portfolio() {
   ];
   return (
     <section id="portfolio" className="border-b border-[color:var(--border)] bg-[color:var(--background-alt)]">
-      <div className="mx-auto max-w-[1240px] px-6 md:px-10 py-24 md:py-32">
+      <div className="mx-auto max-w-[1180px] px-6 md:px-10 py-24 md:py-32">
         <p className="eyebrow" data-reveal>
           The Portfolio
         </p>
@@ -233,11 +224,11 @@ function Portfolio() {
           the sectors that open first.
         </p>
 
-        <div className="mt-16 md:mt-20 grid md:grid-cols-3 gap-px bg-[color:var(--border)] border border-[color:var(--border)]">
+        <div className="mt-16 md:mt-20 grid md:grid-cols-3 gap-3">
           {cats.map((c, i) => (
             <article
               key={i}
-              className="group bg-[color:var(--background)] p-8 md:p-10 flex flex-col relative transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_18px_40px_-24px_rgba(31,77,68,0.45)]"
+              className="group template-panel rounded-lg p-8 md:p-10 flex flex-col relative transition-all duration-300 hover:-translate-y-1 hover:border-[color:var(--accent)]/70"
               data-reveal
             >
               <h3 className="font-serif text-[28px] md:text-[32px] leading-[1.15] tracking-[-0.01em]">
@@ -261,22 +252,22 @@ function Portfolio() {
 
         <a
           href="/cubaanalytics"
-          className="group mt-px block bg-[#0E100C] text-[#ECE7DC] p-8 md:p-10 border border-[color:var(--border)] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_18px_40px_-24px_rgba(198,161,75,0.45)]"
+          className="group mt-3 block template-panel rounded-lg p-8 md:p-10 transition-all duration-300 hover:-translate-y-1 hover:border-[color:var(--accent)]/70"
           data-reveal
         >
           <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
             <div>
-              <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-[#C6A14B]">
+              <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-[color:var(--brass)]">
                 Operating Company
               </p>
-              <h3 className="mt-3 font-serif text-[28px] md:text-[32px] leading-[1.15] tracking-[-0.01em] text-[#ECE7DC]">
+              <h3 className="mt-3 font-serif text-[28px] md:text-[32px] leading-[1.15] text-[color:var(--foreground)]">
                 CubaAnalytics
               </h3>
-              <p className="mt-2 text-[17px] text-[#90917C] leading-[1.6] max-w-[60ch]">
+              <p className="mt-2 text-[17px] text-[color:var(--muted-foreground)] leading-[1.6] max-w-[60ch]">
                 Advisory for the Cuban transition. Reported from the ground.
               </p>
             </div>
-            <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-[#C6A14B] group-hover:translate-x-1 transition-transform">
+            <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-[color:var(--brass)] group-hover:translate-x-1 transition-transform">
               Visit →
             </span>
           </div>
@@ -308,18 +299,18 @@ function Figures() {
     { n: "10 yrs+", l: "Operator experience behind the portfolio" },
   ];
   return (
-    <section className="border-b border-[color:var(--border)] bg-[color:var(--accent)]">
-      <div className="mx-auto max-w-[1240px] px-6 md:px-10 py-16 md:py-20">
-        <div className="grid grid-cols-2 md:grid-cols-4 divide-x divide-[#F6F3EC]/15">
+    <section className="border-b border-[color:var(--border)] bg-[color:var(--background)] template-grid">
+      <div className="mx-auto max-w-[1180px] px-6 md:px-10 py-16 md:py-20">
+        <div className="grid grid-cols-2 gap-3 md:grid-cols-4">
           {figs.map((f, i) => (
-            <div key={i} className="px-4 md:px-8 first:pl-0 py-4" data-reveal>
+            <div key={i} className="template-panel rounded-lg px-5 md:px-7 py-7" data-reveal>
               <div
                 className="font-serif text-[48px] md:text-[68px] leading-none tracking-[-0.02em]"
                 style={{ color: "var(--brass)" }}
               >
                 {f.n}
               </div>
-              <div className="mt-4 font-mono text-[10px] uppercase tracking-[0.2em] text-[#E8E3D5] max-w-[22ch]">
+              <div className="mt-4 font-mono text-[10px] uppercase tracking-[0.2em] text-[color:var(--muted-foreground)] max-w-[22ch]">
                 {f.l}
               </div>
             </div>
@@ -333,7 +324,7 @@ function Figures() {
 function Edge() {
   return (
     <section className="border-b border-[color:var(--border)]">
-      <div className="mx-auto max-w-[1240px] px-6 md:px-10 py-24 md:py-32 grid md:grid-cols-[200px_1fr] gap-12">
+      <div className="mx-auto max-w-[1180px] px-6 md:px-10 py-24 md:py-32 grid md:grid-cols-[200px_1fr] gap-12">
         <div>
           <p className="eyebrow" data-reveal>
             The Edge
@@ -376,7 +367,7 @@ function Approach() {
   ];
   return (
     <section id="approach" className="border-b border-[color:var(--border)] bg-[color:var(--background-alt)]">
-      <div className="mx-auto max-w-[1240px] px-6 md:px-10 py-24 md:py-32">
+      <div className="mx-auto max-w-[1180px] px-6 md:px-10 py-24 md:py-32">
         <p className="eyebrow" data-reveal>
           Approach
         </p>
@@ -386,11 +377,11 @@ function Approach() {
         >
           How it works.
         </h2>
-        <ol className="mt-16 grid md:grid-cols-3 gap-px bg-[color:var(--border)] border border-[color:var(--border)]">
+        <ol className="mt-16 grid md:grid-cols-3 gap-3">
           {steps.map((s) => (
             <li
               key={s.n}
-              className="bg-[color:var(--background)] p-8 md:p-10"
+              className="template-panel rounded-lg p-8 md:p-10"
               data-reveal
             >
               <h3 className="font-serif text-[26px] tracking-[-0.01em]">{s.h}</h3>
@@ -415,7 +406,7 @@ function Approach() {
 function Compliance() {
   return (
     <section className="border-b border-[color:var(--border)]">
-      <div className="mx-auto max-w-[1240px] px-6 md:px-10 py-20 md:py-24 grid md:grid-cols-[200px_1fr] gap-12">
+      <div className="mx-auto max-w-[1180px] px-6 md:px-10 py-20 md:py-24 grid md:grid-cols-[200px_1fr] gap-12">
         <div>
           <p className="eyebrow" data-reveal>
             Compliance
@@ -448,7 +439,7 @@ function Inquire() {
   const label = "font-mono text-[10px] uppercase tracking-[0.2em] text-[color:var(--muted-foreground)]";
   return (
     <section id="inquire" className="border-b border-[color:var(--border)] bg-[color:var(--background-alt)]">
-      <div className="mx-auto max-w-[1240px] px-6 md:px-10 py-24 md:py-32 grid md:grid-cols-[1fr_1.2fr] gap-16">
+      <div className="mx-auto max-w-[1180px] px-6 md:px-10 py-24 md:py-32 grid md:grid-cols-[1fr_1.2fr] gap-16">
         <div>
           <p className="eyebrow" data-reveal>
             Inquire
@@ -474,7 +465,7 @@ function Inquire() {
             contact@pradostrategies.com
           </a>
         </div>
-        <form onSubmit={onSubmit} className="space-y-8" data-reveal>
+        <form onSubmit={onSubmit} className="template-panel rounded-lg p-7 md:p-10 space-y-8" data-reveal>
           <div className="grid sm:grid-cols-2 gap-8">
             <div>
               <label htmlFor="inquire-name" className={label}>Name</label>
