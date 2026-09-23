@@ -19,17 +19,17 @@ export function SiteNav({ homeAnchors = false }: { homeAnchors?: boolean }) {
     : NAV_LINKS;
   const inquire = homeAnchors ? "#inquire" : "/#inquire";
   return (
-    <header className="sticky top-0 z-50 bg-[color:var(--background)]/90 backdrop-blur-sm border-b border-[color:var(--border)]">
-      <nav className="mx-auto max-w-[1240px] px-4 sm:px-6 md:px-10 h-20 md:h-28 flex items-center justify-between gap-4">
+    <header className="sticky top-0 z-50 bg-[color:var(--background)]/80 backdrop-blur-xl border-b border-[color:var(--border)]">
+      <nav className="mx-auto max-w-[1180px] px-4 sm:px-6 md:px-10 h-20 flex items-center justify-between gap-4">
         <a href="/" className="flex items-center min-w-0">
-          <img src={LOGO} alt="Prado Strategies" className="h-16 md:h-28 w-auto" />
+          <img src={LOGO} alt="Prado Strategies" className="h-14 md:h-16 w-auto brightness-0 invert opacity-90" />
         </a>
         <ul className="hidden md:flex items-center gap-8">
           {links.map(([label, href]) => (
             <li key={href}>
               <a
                 href={href}
-                className="font-mono text-[11px] uppercase tracking-[0.18em] text-[color:var(--foreground)] hover:text-[color:var(--accent)] transition-colors"
+                className="font-mono text-[10px] uppercase tracking-[0.18em] text-[color:var(--muted-foreground)] hover:text-[color:var(--foreground)] transition-colors"
               >
                 {label}
               </a>
@@ -38,7 +38,7 @@ export function SiteNav({ homeAnchors = false }: { homeAnchors?: boolean }) {
           <li>
             <a
               href={inquire}
-              className="font-mono text-[11px] uppercase tracking-[0.18em] px-3 py-1.5 border border-[color:var(--accent)] text-[color:var(--accent)] hover:bg-[color:var(--accent)] hover:text-[color:var(--accent-foreground)] transition-colors"
+              className="font-mono text-[10px] uppercase tracking-[0.18em] px-4 py-2 border border-[color:var(--accent)]/60 text-[color:var(--accent)] hover:bg-[color:var(--accent)] hover:text-[color:var(--accent-foreground)] transition-colors rounded-md"
             >
               Inquire
             </a>
@@ -46,7 +46,7 @@ export function SiteNav({ homeAnchors = false }: { homeAnchors?: boolean }) {
         </ul>
         <a
           href={inquire}
-          className="md:hidden font-mono text-[11px] uppercase tracking-[0.18em] px-3 py-1.5 border border-[color:var(--accent)] text-[color:var(--accent)]"
+          className="md:hidden font-mono text-[10px] uppercase tracking-[0.18em] px-3 py-2 border border-[color:var(--accent)]/60 text-[color:var(--accent)] rounded-md"
         >
           Inquire
         </a>
@@ -73,10 +73,10 @@ export function SiteFooter({ homeAnchors = false }: { homeAnchors?: boolean }) {
     ["Inquire", homeAnchors ? "#inquire" : "/#inquire"],
   ];
   return (
-    <footer>
-      <div className="mx-auto max-w-[1240px] px-6 md:px-10 py-14 grid md:grid-cols-3 gap-12 items-start">
+    <footer className="bg-[color:var(--background)] border-t border-[color:var(--border)]">
+      <div className="mx-auto max-w-[1180px] px-6 md:px-10 py-16 grid md:grid-cols-3 gap-12 items-start">
         <div className="min-w-0">
-          <img src={LOGO} alt="Prado Strategies" className="h-20 w-auto" />
+          <img src={LOGO} alt="Prado Strategies" className="h-16 w-auto brightness-0 invert opacity-90" />
           <p className="mt-3 font-mono text-[11px] uppercase tracking-[0.18em] text-[color:var(--muted-foreground)]">
             © 2026 Prado Strategies · Miami, Florida
           </p>
@@ -128,8 +128,9 @@ export function PageHeader({
   intro?: string;
 }) {
   return (
-    <section className="border-b border-[color:var(--border)] bg-[color:var(--background-alt)]">
-      <div className="mx-auto max-w-[1240px] px-6 md:px-10 py-20 md:py-28">
+    <section className="relative overflow-hidden border-b border-[color:var(--border)] bg-[color:var(--background-alt)] template-grid">
+      <div className="absolute inset-0 light-field pointer-events-none" />
+      <div className="relative mx-auto max-w-[1180px] px-6 md:px-10 py-24 md:py-32">
         <p className="eyebrow">{eyebrow}</p>
         <h1 className="mt-6 font-serif text-[40px] md:text-[64px] leading-[1.04] tracking-[-0.015em] max-w-[20ch]">
           {title}
