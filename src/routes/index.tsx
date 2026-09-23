@@ -88,10 +88,7 @@ function Hero() {
           alt="Paseo del Prado promenade in Havana, Cuba"
           className="w-full h-full object-cover opacity-20 grayscale"
         />
-        <div
-          className="absolute inset-0"
-          className="absolute inset-0 bg-[color:var(--background)]/55"
-        />
+        <div className="absolute inset-0 bg-[color:var(--background)]/55" />
         <div className="absolute inset-0 light-field" />
       </div>
       <div className="relative z-10 mx-auto w-full max-w-[900px] px-6 md:px-10 py-24 md:py-32 text-center">
