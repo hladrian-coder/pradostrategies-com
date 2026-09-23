@@ -15,22 +15,20 @@
   --color-ink: var(--foreground);
   --color-paper: var(--background);
   --font-serif: "Cormorant Garamond", "Libre Caslon Text", Georgia, serif;
-  --font-body: "Karla", ui-sans-serif, sans-serif;
+  --font-body: "Source Serif 4", Georgia, serif;
   --font-mono: "IBM Plex Mono", ui-monospace, monospace;
 }
 
 :root {
-  --background: oklch(0.165 0.004 160);
-  --background-alt: oklch(0.275 0.006 145);
-  --foreground: oklch(0.96 0.018 90);
-  --muted: oklch(0.225 0.005 150);
-  --muted-foreground: oklch(0.72 0.015 88);
-  --border: oklch(0.66 0.09 80 / 0.3);
-  --accent: oklch(0.66 0.09 80);
-  --accent-foreground: oklch(0.165 0.004 160);
-  --brass: oklch(0.66 0.09 80);
-  --light-field: oklch(0.66 0.09 80 / 0.13);
-  --light-field-soft: oklch(0.96 0.018 90 / 0.04);
+  --background: #F6F3EC;
+  --background-alt: #EDE8DC;
+  --foreground: #1C1A17;
+  --muted: #EDE8DC;
+  --muted-foreground: #5C5A52;
+  --border: #D6CFBE;
+  --accent: #1F4D44;
+  --accent-foreground: #F6F3EC;
+  --brass: #A8823C;
 }
 
 @layer base {
@@ -48,33 +46,13 @@
     line-height: 1.65;
     -webkit-font-smoothing: antialiased;
     font-feature-settings: "kern", "liga";
-    letter-spacing: 0;
   }
   h1, h2, h3, h4 {
     font-family: var(--font-serif);
     font-weight: 500;
-    letter-spacing: 0;
+    letter-spacing: -0.01em;
     color: var(--foreground);
   }
-}
-
-@utility template-grid {
-  background-image:
-    linear-gradient(color-mix(in oklab, var(--foreground) 4%, transparent) 1px, transparent 1px),
-    linear-gradient(90deg, color-mix(in oklab, var(--foreground) 4%, transparent) 1px, transparent 1px);
-  background-size: 54px 54px;
-}
-
-@utility light-field {
-  background:
-    radial-gradient(ellipse 44% 52% at 50% 12%, var(--light-field), transparent 72%),
-    radial-gradient(ellipse 66% 58% at 50% 22%, var(--light-field-soft), transparent 76%);
-}
-
-@utility template-panel {
-  border: 1px solid var(--border);
-  background: color-mix(in oklab, var(--background-alt) 88%, transparent);
-  box-shadow: inset 0 1px 0 color-mix(in oklab, var(--foreground) 4%, transparent);
 }
 
 @utility eyebrow {
