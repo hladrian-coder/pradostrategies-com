@@ -77,17 +77,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Prado Strategies — Premium Cuba Domain Portfolio" },
-      { name: "description", content: "A curated portfolio of premium Cuba domain names — the digital infrastructure of the island's reopening. Available to qualified parties." },
+      { title: "Prado Strategies" },
       { name: "author", content: "Prado Strategies" },
-      { property: "og:title", content: "Prado Strategies — Premium Cuba Domain Portfolio" },
-      { property: "og:description", content: "A curated portfolio of premium Cuba domain names — the digital infrastructure of the island's reopening. Available to qualified parties." },
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary" },
-      { name: "twitter:title", content: "Prado Strategies — Premium Cuba Domain Portfolio" },
-      { name: "twitter:description", content: "A curated portfolio of premium Cuba domain names — the digital infrastructure of the island's reopening. Available to qualified parties." },
-      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/810df370-f7f7-406c-a9c1-a3e02bc4ec90/id-preview-a124fc11--4508d425-2e92-4e93-b9ce-f029b911e542.lovable.app-1781480490149.png" },
-      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/810df370-f7f7-406c-a9c1-a3e02bc4ec90/id-preview-a124fc11--4508d425-2e92-4e93-b9ce-f029b911e542.lovable.app-1781480490149.png" },
     ],
     links: [
       { rel: "stylesheet", href: appCss },

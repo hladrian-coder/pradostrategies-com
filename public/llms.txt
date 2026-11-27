@@ -1,11 +1,20 @@
 # Prado Strategies
 
-> A private portfolio of premium Cuba-focused domain names held by Prado Strategies, a sub-brand of Royal Palm Elite Services.
+> An independent, privately held strategic digital asset holding company focused on selected Cuba-related domains and a long-term, sector-oriented approach.
 
 ## Pages
 
-- [Home](/): Thesis, portfolio of premium domains, approach, and inquiry contact.
+- [Home](https://pradostrategies.com/)
+- [Portfolio](https://pradostrategies.com/portfolio)
+- [Investment Thesis](https://pradostrategies.com/investment-thesis)
+- [Insights](https://pradostrategies.com/insights): Unpublished editorial concepts, not published research.
+- [About](https://pradostrategies.com/about)
+- [Contact](https://pradostrategies.com/contact)
 
 ## Contact
 
-- Email: info@royalpalmelite.com
+- Email: contact@pradostrategies.com
+
+## Positioning
+
+Prado Strategies is not a travel agency, airport operator, domain marketplace or investment fund. Portfolio references do not imply affiliation, endorsement or operational authorization by third parties.

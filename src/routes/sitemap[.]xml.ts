@@ -1,5 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import type {} from "@tanstack/react-start";
+import { categories } from "@/content/portfolio";
+import { insights, isPublished } from "@/content/insights";
 
 const BASE_URL = "https://pradostrategies.com";
 
@@ -14,7 +16,12 @@ export const Route = createFileRoute("/sitemap.xml")({
           { path: "/portfolio/private-aviation", changefreq: "monthly", priority: "0.8" },
           { path: "/portfolio/maritime", changefreq: "monthly", priority: "0.8" },
           { path: "/approach", changefreq: "monthly", priority: "0.7" },
-          { path: "/cubaanalytics", changefreq: "monthly", priority: "0.7" },
+          { path: "/investment-thesis", changefreq: "monthly", priority: "0.8" },
+          { path: "/insights", changefreq: "monthly", priority: "0.8" },
+          { path: "/about", changefreq: "monthly", priority: "0.7" },
+          { path: "/contact", changefreq: "monthly", priority: "0.7" },
+          ...categories.filter((category) => category.id !== "maritime").map((category) => ({ path: category.path, changefreq: "monthly", priority: "0.8" })),
+          ...insights.filter(isPublished).map((insight) => ({ path: `/insights/${insight.slug}`, changefreq: "monthly", priority: "0.7" })),
         ];
         const urls = entries.map(
           (e) =>

@@ -1,5 +1,8 @@
-# Roadmap
+# Phase 1 Roadmap
 
-- [x] Rebuild the existing Prado Strategies homepage in the supplied Ignite template style.
-- [x] Preserve all current Prado content, routes, metadata, links, logo, and imagery without adding new copy.
-- [x] Verify desktop and mobile presentation.
+- [ ] Implement the supplied homepage, primary pages, and shared navigation without redesigning the site.
+- [ ] Organize all portfolio assets and unpublished Insights concepts in reusable data structures.
+- [ ] Provide a validated contact flow that honestly opens an email draft, without claiming delivery.
+- [ ] Preserve existing public URLs, update SEO foundations, and remove unsupported positioning claims.
+- [ ] Test portfolio rules, contact validation, every route, internal links, and mobile navigation.
+- [ ] Record architecture decisions and complete the required package security update.

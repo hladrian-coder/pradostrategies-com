@@ -14,7 +14,7 @@ export default defineTool({
         type: "text",
         text: [
           "Prado Strategies (Miami, Florida).",
-          "It holds a private portfolio of premium Cuba-focused domain names — digital infrastructure positioned for a post-normalization Cuba across airports, private aviation, and maritime naming assets.",
+          "It is an independent, privately held strategic digital asset holding company focused on Cuba-related aviation, maritime, experiences, business intelligence, and corporate brand assets. It takes a selective, long-term approach without predicting economic or political outcomes.",
           "Confidential inquiries are answered personally at contact@pradostrategies.com.",
           "Website: https://pradostrategies.com",
         ].join("\n\n"),
