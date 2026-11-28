@@ -115,6 +115,9 @@
   @media (min-width: 768px) { padding-inline: 40px; }
 }
 @utility hero-overlay { background: var(--hero-overlay); }
+@utility hero-scrim {
+  background: linear-gradient(to bottom, rgba(15,22,20,0.72) 0%, rgba(15,22,20,0.62) 50%, rgba(15,22,20,0.82) 100%);
+}
 @layer base {
   a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
   [id] { scroll-margin-top: 120px; }
