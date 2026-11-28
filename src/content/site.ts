@@ -3,7 +3,7 @@ export const site = {
   origin: "https://pradostrategies.com",
   email: "contact@pradostrategies.com",
   description: "Prado Strategies acquires and holds strategically selected digital assets positioned around emerging commercial opportunities in Cuba.",
-  disclaimer: "Prado Strategies is an independent digital asset holding company. References to airports, locations, businesses, industries or infrastructure are for portfolio positioning and informational purposes only and do not imply affiliation, endorsement, ownership, operational involvement or authorization by any government, airport operator, institution or third party.",
+  disclaimer: "Prado Strategies is an independent digital asset holding company. References to airports, locations, businesses, infrastructure, industries or other entities are for informational and portfolio-positioning purposes only. Prado Strategies is not affiliated with, endorsed by, or authorized by any government, airport operator, institution or third party unless expressly stated.",
 };
 export const principles = [
   { title: "Sector Focus", body: "We prioritize identifiable sectors and commercial applications rather than indiscriminate domain accumulation." },
