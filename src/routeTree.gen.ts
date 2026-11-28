@@ -9,32 +9,36 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
-import { Route as McpRouteImport } from './routes/mcp'
-import { Route as CubaanalyticsRouteImport } from './routes/cubaanalytics'
-import { Route as ApproachRouteImport } from './routes/approach'
 import { Route as IndexRouteImport } from './routes/index'
-import { Route as PortfolioIndexRouteImport } from './routes/portfolio.index'
-import { Route as PortfolioPrivateAviationRouteImport } from './routes/portfolio.private-aviation'
-import { Route as PortfolioMaritimeRouteImport } from './routes/portfolio.maritime'
-import { Route as PortfolioAirportsRouteImport } from './routes/portfolio.airports'
-import { Route as Char91DotwellKnownChar93OauthProtectedResourceRouteImport } from './routes/[.well-known]/oauth-protected-resource'
+import { Route as AboutRouteImport } from './routes/about'
+import { Route as ApproachRouteImport } from './routes/approach'
+import { Route as ContactRouteImport } from './routes/contact'
+import { Route as CubaanalyticsRouteImport } from './routes/cubaanalytics'
+import { Route as InsightsRouteImport } from './routes/insights'
+import { Route as InvestmentThesisRouteImport } from './routes/investment-thesis'
+import { Route as McpRouteImport } from './routes/mcp'
+import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as Char91DotmcpChar93ListToolsRouteImport } from './routes/[.mcp]/list-tools'
+import { Route as Char91DotwellKnownChar93OauthProtectedResourceRouteImport } from './routes/[.well-known]/oauth-protected-resource'
+import { Route as InsightsSlugRouteImport } from './routes/insights_.$slug'
+import { Route as PortfolioIndexRouteImport } from './routes/portfolio.index'
+import { Route as PortfolioAirportsRouteImport } from './routes/portfolio.airports'
+import { Route as PortfolioAviationRouteImport } from './routes/portfolio.aviation'
+import { Route as PortfolioCorporateBrandRouteImport } from './routes/portfolio.corporate-brand'
+import { Route as PortfolioExperiencesTravelRouteImport } from './routes/portfolio.experiences-travel'
+import { Route as PortfolioIntelligenceRouteImport } from './routes/portfolio.intelligence'
+import { Route as PortfolioMaritimeRouteImport } from './routes/portfolio.maritime'
+import { Route as PortfolioPrivateAviationRouteImport } from './routes/portfolio.private-aviation'
 import { Route as Char91DotmcpChar93InvokeToolToolRouteImport } from './routes/[.mcp]/invoke-tool/$tool'
 
-const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
-  id: '/sitemap.xml',
-  path: '/sitemap.xml',
+const IndexRoute = IndexRouteImport.update({
+  id: '/',
+  path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
-const McpRoute = McpRouteImport.update({
-  id: '/mcp',
-  path: '/mcp',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const CubaanalyticsRoute = CubaanalyticsRouteImport.update({
-  id: '/cubaanalytics',
-  path: '/cubaanalytics',
+const AboutRoute = AboutRouteImport.update({
+  id: '/about',
+  path: '/about',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ApproachRoute = ApproachRouteImport.update({
@@ -42,9 +46,51 @@ const ApproachRoute = ApproachRouteImport.update({
   path: '/approach',
   getParentRoute: () => rootRouteImport,
 } as any)
-const IndexRoute = IndexRouteImport.update({
-  id: '/',
-  path: '/',
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CubaanalyticsRoute = CubaanalyticsRouteImport.update({
+  id: '/cubaanalytics',
+  path: '/cubaanalytics',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const InsightsRoute = InsightsRouteImport.update({
+  id: '/insights',
+  path: '/insights',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const InvestmentThesisRoute = InvestmentThesisRouteImport.update({
+  id: '/investment-thesis',
+  path: '/investment-thesis',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const McpRoute = McpRouteImport.update({
+  id: '/mcp',
+  path: '/mcp',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
+  id: '/sitemap.xml',
+  path: '/sitemap.xml',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const Char91DotmcpChar93ListToolsRoute =
+  Char91DotmcpChar93ListToolsRouteImport.update({
+    id: '/.mcp/list-tools',
+    path: '/.mcp/list-tools',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const Char91DotwellKnownChar93OauthProtectedResourceRoute =
+  Char91DotwellKnownChar93OauthProtectedResourceRouteImport.update({
+    id: '/.well-known/oauth-protected-resource',
+    path: '/.well-known/oauth-protected-resource',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const InsightsSlugRoute = InsightsSlugRouteImport.update({
+  id: '/insights_/$slug',
+  path: '/insights/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
 const PortfolioIndexRoute = PortfolioIndexRouteImport.update({
@@ -52,32 +98,41 @@ const PortfolioIndexRoute = PortfolioIndexRouteImport.update({
   path: '/portfolio/',
   getParentRoute: () => rootRouteImport,
 } as any)
-const PortfolioPrivateAviationRoute =
-  PortfolioPrivateAviationRouteImport.update({
-    id: '/portfolio/private-aviation',
-    path: '/portfolio/private-aviation',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const PortfolioMaritimeRoute = PortfolioMaritimeRouteImport.update({
-  id: '/portfolio/maritime',
-  path: '/portfolio/maritime',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const PortfolioAirportsRoute = PortfolioAirportsRouteImport.update({
   id: '/portfolio/airports',
   path: '/portfolio/airports',
   getParentRoute: () => rootRouteImport,
 } as any)
-const Char91DotwellKnownChar93OauthProtectedResourceRoute =
-  Char91DotwellKnownChar93OauthProtectedResourceRouteImport.update({
-    id: '/.well-known/oauth-protected-resource',
-    path: '/.well-known/oauth-protected-resource',
+const PortfolioAviationRoute = PortfolioAviationRouteImport.update({
+  id: '/portfolio/aviation',
+  path: '/portfolio/aviation',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PortfolioCorporateBrandRoute = PortfolioCorporateBrandRouteImport.update({
+  id: '/portfolio/corporate-brand',
+  path: '/portfolio/corporate-brand',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PortfolioExperiencesTravelRoute =
+  PortfolioExperiencesTravelRouteImport.update({
+    id: '/portfolio/experiences-travel',
+    path: '/portfolio/experiences-travel',
     getParentRoute: () => rootRouteImport,
   } as any)
-const Char91DotmcpChar93ListToolsRoute =
-  Char91DotmcpChar93ListToolsRouteImport.update({
-    id: '/.mcp/list-tools',
-    path: '/.mcp/list-tools',
+const PortfolioIntelligenceRoute = PortfolioIntelligenceRouteImport.update({
+  id: '/portfolio/intelligence',
+  path: '/portfolio/intelligence',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PortfolioMaritimeRoute = PortfolioMaritimeRouteImport.update({
+  id: '/portfolio/maritime',
+  path: '/portfolio/maritime',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PortfolioPrivateAviationRoute =
+  PortfolioPrivateAviationRouteImport.update({
+    id: '/portfolio/private-aviation',
+    path: '/portfolio/private-aviation',
     getParentRoute: () => rootRouteImport,
   } as any)
 const Char91DotmcpChar93InvokeToolToolRoute =
@@ -89,13 +144,22 @@ const Char91DotmcpChar93InvokeToolToolRoute =
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
   '/approach': typeof ApproachRoute
+  '/contact': typeof ContactRoute
   '/cubaanalytics': typeof CubaanalyticsRoute
+  '/insights': typeof InsightsRoute
+  '/investment-thesis': typeof InvestmentThesisRoute
   '/mcp': typeof McpRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/.mcp/list-tools': typeof Char91DotmcpChar93ListToolsRoute
   '/.well-known/oauth-protected-resource': typeof Char91DotwellKnownChar93OauthProtectedResourceRoute
+  '/insights/$slug': typeof InsightsSlugRoute
   '/portfolio/airports': typeof PortfolioAirportsRoute
+  '/portfolio/aviation': typeof PortfolioAviationRoute
+  '/portfolio/corporate-brand': typeof PortfolioCorporateBrandRoute
+  '/portfolio/experiences-travel': typeof PortfolioExperiencesTravelRoute
+  '/portfolio/intelligence': typeof PortfolioIntelligenceRoute
   '/portfolio/maritime': typeof PortfolioMaritimeRoute
   '/portfolio/private-aviation': typeof PortfolioPrivateAviationRoute
   '/portfolio/': typeof PortfolioIndexRoute
@@ -103,13 +167,22 @@ export interface FileRoutesByFullPath {
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
   '/approach': typeof ApproachRoute
+  '/contact': typeof ContactRoute
   '/cubaanalytics': typeof CubaanalyticsRoute
+  '/insights': typeof InsightsRoute
+  '/investment-thesis': typeof InvestmentThesisRoute
   '/mcp': typeof McpRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/.mcp/list-tools': typeof Char91DotmcpChar93ListToolsRoute
   '/.well-known/oauth-protected-resource': typeof Char91DotwellKnownChar93OauthProtectedResourceRoute
+  '/insights/$slug': typeof InsightsSlugRoute
   '/portfolio/airports': typeof PortfolioAirportsRoute
+  '/portfolio/aviation': typeof PortfolioAviationRoute
+  '/portfolio/corporate-brand': typeof PortfolioCorporateBrandRoute
+  '/portfolio/experiences-travel': typeof PortfolioExperiencesTravelRoute
+  '/portfolio/intelligence': typeof PortfolioIntelligenceRoute
   '/portfolio/maritime': typeof PortfolioMaritimeRoute
   '/portfolio/private-aviation': typeof PortfolioPrivateAviationRoute
   '/portfolio': typeof PortfolioIndexRoute
@@ -118,13 +191,22 @@ export interface FileRoutesByTo {
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
   '/approach': typeof ApproachRoute
+  '/contact': typeof ContactRoute
   '/cubaanalytics': typeof CubaanalyticsRoute
+  '/insights': typeof InsightsRoute
+  '/investment-thesis': typeof InvestmentThesisRoute
   '/mcp': typeof McpRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/.mcp/list-tools': typeof Char91DotmcpChar93ListToolsRoute
   '/.well-known/oauth-protected-resource': typeof Char91DotwellKnownChar93OauthProtectedResourceRoute
+  '/insights_/$slug': typeof InsightsSlugRoute
   '/portfolio/airports': typeof PortfolioAirportsRoute
+  '/portfolio/aviation': typeof PortfolioAviationRoute
+  '/portfolio/corporate-brand': typeof PortfolioCorporateBrandRoute
+  '/portfolio/experiences-travel': typeof PortfolioExperiencesTravelRoute
+  '/portfolio/intelligence': typeof PortfolioIntelligenceRoute
   '/portfolio/maritime': typeof PortfolioMaritimeRoute
   '/portfolio/private-aviation': typeof PortfolioPrivateAviationRoute
   '/portfolio/': typeof PortfolioIndexRoute
@@ -134,13 +216,22 @@ export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
+    | '/about'
     | '/approach'
+    | '/contact'
     | '/cubaanalytics'
+    | '/insights'
+    | '/investment-thesis'
     | '/mcp'
     | '/sitemap.xml'
     | '/.mcp/list-tools'
     | '/.well-known/oauth-protected-resource'
+    | '/insights/$slug'
     | '/portfolio/airports'
+    | '/portfolio/aviation'
+    | '/portfolio/corporate-brand'
+    | '/portfolio/experiences-travel'
+    | '/portfolio/intelligence'
     | '/portfolio/maritime'
     | '/portfolio/private-aviation'
     | '/portfolio/'
@@ -148,13 +239,22 @@ export interface FileRouteTypes {
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
+    | '/about'
     | '/approach'
+    | '/contact'
     | '/cubaanalytics'
+    | '/insights'
+    | '/investment-thesis'
     | '/mcp'
     | '/sitemap.xml'
     | '/.mcp/list-tools'
     | '/.well-known/oauth-protected-resource'
+    | '/insights/$slug'
     | '/portfolio/airports'
+    | '/portfolio/aviation'
+    | '/portfolio/corporate-brand'
+    | '/portfolio/experiences-travel'
+    | '/portfolio/intelligence'
     | '/portfolio/maritime'
     | '/portfolio/private-aviation'
     | '/portfolio'
@@ -162,13 +262,22 @@ export interface FileRouteTypes {
   id:
     | '__root__'
     | '/'
+    | '/about'
     | '/approach'
+    | '/contact'
     | '/cubaanalytics'
+    | '/insights'
+    | '/investment-thesis'
     | '/mcp'
     | '/sitemap.xml'
     | '/.mcp/list-tools'
     | '/.well-known/oauth-protected-resource'
+    | '/insights_/$slug'
     | '/portfolio/airports'
+    | '/portfolio/aviation'
+    | '/portfolio/corporate-brand'
+    | '/portfolio/experiences-travel'
+    | '/portfolio/intelligence'
     | '/portfolio/maritime'
     | '/portfolio/private-aviation'
     | '/portfolio/'
@@ -177,13 +286,22 @@ export interface FileRouteTypes {
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AboutRoute: typeof AboutRoute
   ApproachRoute: typeof ApproachRoute
+  ContactRoute: typeof ContactRoute
   CubaanalyticsRoute: typeof CubaanalyticsRoute
+  InsightsRoute: typeof InsightsRoute
+  InvestmentThesisRoute: typeof InvestmentThesisRoute
   McpRoute: typeof McpRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   Char91DotmcpChar93ListToolsRoute: typeof Char91DotmcpChar93ListToolsRoute
   Char91DotwellKnownChar93OauthProtectedResourceRoute: typeof Char91DotwellKnownChar93OauthProtectedResourceRoute
+  InsightsSlugRoute: typeof InsightsSlugRoute
   PortfolioAirportsRoute: typeof PortfolioAirportsRoute
+  PortfolioAviationRoute: typeof PortfolioAviationRoute
+  PortfolioCorporateBrandRoute: typeof PortfolioCorporateBrandRoute
+  PortfolioExperiencesTravelRoute: typeof PortfolioExperiencesTravelRoute
+  PortfolioIntelligenceRoute: typeof PortfolioIntelligenceRoute
   PortfolioMaritimeRoute: typeof PortfolioMaritimeRoute
   PortfolioPrivateAviationRoute: typeof PortfolioPrivateAviationRoute
   PortfolioIndexRoute: typeof PortfolioIndexRoute
@@ -192,25 +310,18 @@ export interface RootRouteChildren {
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/sitemap.xml': {
-      id: '/sitemap.xml'
-      path: '/sitemap.xml'
-      fullPath: '/sitemap.xml'
-      preLoaderRoute: typeof SitemapDotxmlRouteImport
+    '/': {
+      id: '/'
+      path: '/'
+      fullPath: '/'
+      preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/mcp': {
-      id: '/mcp'
-      path: '/mcp'
-      fullPath: '/mcp'
-      preLoaderRoute: typeof McpRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/cubaanalytics': {
-      id: '/cubaanalytics'
-      path: '/cubaanalytics'
-      fullPath: '/cubaanalytics'
-      preLoaderRoute: typeof CubaanalyticsRouteImport
+    '/about': {
+      id: '/about'
+      path: '/about'
+      fullPath: '/about'
+      preLoaderRoute: typeof AboutRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/approach': {
@@ -220,39 +331,53 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ApproachRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/': {
-      id: '/'
-      path: '/'
-      fullPath: '/'
-      preLoaderRoute: typeof IndexRouteImport
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/portfolio/': {
-      id: '/portfolio/'
-      path: '/portfolio'
-      fullPath: '/portfolio/'
-      preLoaderRoute: typeof PortfolioIndexRouteImport
+    '/cubaanalytics': {
+      id: '/cubaanalytics'
+      path: '/cubaanalytics'
+      fullPath: '/cubaanalytics'
+      preLoaderRoute: typeof CubaanalyticsRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/portfolio/private-aviation': {
-      id: '/portfolio/private-aviation'
-      path: '/portfolio/private-aviation'
-      fullPath: '/portfolio/private-aviation'
-      preLoaderRoute: typeof PortfolioPrivateAviationRouteImport
+    '/insights': {
+      id: '/insights'
+      path: '/insights'
+      fullPath: '/insights'
+      preLoaderRoute: typeof InsightsRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/portfolio/maritime': {
-      id: '/portfolio/maritime'
-      path: '/portfolio/maritime'
-      fullPath: '/portfolio/maritime'
-      preLoaderRoute: typeof PortfolioMaritimeRouteImport
+    '/investment-thesis': {
+      id: '/investment-thesis'
+      path: '/investment-thesis'
+      fullPath: '/investment-thesis'
+      preLoaderRoute: typeof InvestmentThesisRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/portfolio/airports': {
-      id: '/portfolio/airports'
-      path: '/portfolio/airports'
-      fullPath: '/portfolio/airports'
-      preLoaderRoute: typeof PortfolioAirportsRouteImport
+    '/mcp': {
+      id: '/mcp'
+      path: '/mcp'
+      fullPath: '/mcp'
+      preLoaderRoute: typeof McpRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sitemap.xml': {
+      id: '/sitemap.xml'
+      path: '/sitemap.xml'
+      fullPath: '/sitemap.xml'
+      preLoaderRoute: typeof SitemapDotxmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/.mcp/list-tools': {
+      id: '/.mcp/list-tools'
+      path: '/.mcp/list-tools'
+      fullPath: '/.mcp/list-tools'
+      preLoaderRoute: typeof Char91DotmcpChar93ListToolsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/.well-known/oauth-protected-resource': {
@@ -262,11 +387,67 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof Char91DotwellKnownChar93OauthProtectedResourceRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/.mcp/list-tools': {
-      id: '/.mcp/list-tools'
-      path: '/.mcp/list-tools'
-      fullPath: '/.mcp/list-tools'
-      preLoaderRoute: typeof Char91DotmcpChar93ListToolsRouteImport
+    '/insights_/$slug': {
+      id: '/insights_/$slug'
+      path: '/insights/$slug'
+      fullPath: '/insights/$slug'
+      preLoaderRoute: typeof InsightsSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/portfolio/': {
+      id: '/portfolio/'
+      path: '/portfolio'
+      fullPath: '/portfolio/'
+      preLoaderRoute: typeof PortfolioIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/portfolio/airports': {
+      id: '/portfolio/airports'
+      path: '/portfolio/airports'
+      fullPath: '/portfolio/airports'
+      preLoaderRoute: typeof PortfolioAirportsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/portfolio/aviation': {
+      id: '/portfolio/aviation'
+      path: '/portfolio/aviation'
+      fullPath: '/portfolio/aviation'
+      preLoaderRoute: typeof PortfolioAviationRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/portfolio/corporate-brand': {
+      id: '/portfolio/corporate-brand'
+      path: '/portfolio/corporate-brand'
+      fullPath: '/portfolio/corporate-brand'
+      preLoaderRoute: typeof PortfolioCorporateBrandRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/portfolio/experiences-travel': {
+      id: '/portfolio/experiences-travel'
+      path: '/portfolio/experiences-travel'
+      fullPath: '/portfolio/experiences-travel'
+      preLoaderRoute: typeof PortfolioExperiencesTravelRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/portfolio/intelligence': {
+      id: '/portfolio/intelligence'
+      path: '/portfolio/intelligence'
+      fullPath: '/portfolio/intelligence'
+      preLoaderRoute: typeof PortfolioIntelligenceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/portfolio/maritime': {
+      id: '/portfolio/maritime'
+      path: '/portfolio/maritime'
+      fullPath: '/portfolio/maritime'
+      preLoaderRoute: typeof PortfolioMaritimeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/portfolio/private-aviation': {
+      id: '/portfolio/private-aviation'
+      path: '/portfolio/private-aviation'
+      fullPath: '/portfolio/private-aviation'
+      preLoaderRoute: typeof PortfolioPrivateAviationRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/.mcp/invoke-tool/$tool': {
@@ -281,14 +462,23 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AboutRoute: AboutRoute,
   ApproachRoute: ApproachRoute,
+  ContactRoute: ContactRoute,
   CubaanalyticsRoute: CubaanalyticsRoute,
+  InsightsRoute: InsightsRoute,
+  InvestmentThesisRoute: InvestmentThesisRoute,
   McpRoute: McpRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
   Char91DotmcpChar93ListToolsRoute: Char91DotmcpChar93ListToolsRoute,
   Char91DotwellKnownChar93OauthProtectedResourceRoute:
     Char91DotwellKnownChar93OauthProtectedResourceRoute,
+  InsightsSlugRoute: InsightsSlugRoute,
   PortfolioAirportsRoute: PortfolioAirportsRoute,
+  PortfolioAviationRoute: PortfolioAviationRoute,
+  PortfolioCorporateBrandRoute: PortfolioCorporateBrandRoute,
+  PortfolioExperiencesTravelRoute: PortfolioExperiencesTravelRoute,
+  PortfolioIntelligenceRoute: PortfolioIntelligenceRoute,
   PortfolioMaritimeRoute: PortfolioMaritimeRoute,
   PortfolioPrivateAviationRoute: PortfolioPrivateAviationRoute,
   PortfolioIndexRoute: PortfolioIndexRoute,

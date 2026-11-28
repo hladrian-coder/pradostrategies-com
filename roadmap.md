@@ -1,5 +1,7 @@
 # Phase 1 Roadmap
 
+- [x] Fix invalid JSX array attributes on both legacy portfolio pages and verify the preview.
+
 - [ ] Implement the supplied homepage, primary pages, and shared navigation without redesigning the site.
 - [ ] Organize all portfolio assets and unpublished Insights concepts in reusable data structures.
 - [ ] Provide a validated contact flow that honestly opens an email draft, without claiming delivery.
