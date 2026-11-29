@@ -34,7 +34,7 @@ function Hero() {
     <div className="absolute inset-0 hero-overlay" />
     <div className="absolute inset-0 hero-scrim md:hidden" />
     <div className="relative site-container pt-20 md:pt-28 pb-16 md:pb-24">
-      <p className="font-mono text-[11px] uppercase text-hero-foreground">Prado Strategies · Miami, Florida</p>
+      <p className="font-mono text-[11px] uppercase text-hero-foreground">Prado Strategies · Digital Asset Holding &amp; Advisory</p>
       <h1 className="mt-8 font-serif text-[42px] sm:text-[56px] md:text-[76px] leading-[1.05] max-w-[18ch] text-hero-foreground">Strategic Digital Assets for Cuba's Next Economy.</h1>
       <p className="mt-8 measure text-[19px] leading-relaxed text-hero-muted">{site.description}</p>
       <p className="mt-5 measure text-[17px] text-hero-muted">Focused on aviation, maritime infrastructure, premium experiences and business intelligence.</p>
