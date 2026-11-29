@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import heroPrado from "@/assets/paseo-prado-dusk.jpg.asset.json";
-import logo from "@/assets/prado-logo-header-tight.png.asset.json";
+import logo from "@/assets/prado-architectural-logo.png.asset.json";
 import { PageLayout, SectionHeader, CTASection, SOCIALS } from "@/components/site-chrome";
 import { Button } from "@/components/ui/button";
 import { AssetGrid } from "@/components/portfolio-content";
@@ -30,7 +30,7 @@ const focusDescriptions: Record<string,string> = {
 };
 function Hero() {
   return <section className="relative isolate overflow-hidden border-b border-border">
-    <img src={heroPrado.url} alt="Paseo del Prado promenade in Havana at dusk, glowing wrought-iron lamps reflecting on the wet marble pavement under a canopy of mature trees" className="absolute inset-0 w-full h-full object-cover" fetchPriority="high" />
+    <img src={heroPrado.url} alt="Paseo del Prado promenade in Havana at dusk, glowing wrought-iron lamps reflecting on the wet marble pavement under a canopy of mature trees" className="absolute inset-0 w-full h-full object-cover brightness-[1.12] contrast-[1.03]" fetchPriority="high" />
     <div className="absolute inset-0 hero-overlay" />
     <div className="absolute inset-0 hero-scrim md:hidden" />
     <div className="relative site-container pt-20 md:pt-28 pb-16 md:pb-24">

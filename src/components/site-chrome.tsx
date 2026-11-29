@@ -3,7 +3,7 @@ import { Link } from "@tanstack/react-router";
 import * as Dialog from "@radix-ui/react-dialog";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import logo from "@/assets/prado-logo-header-tight.png.asset.json";
+import logo from "@/assets/prado-architectural-logo.png.asset.json";
 import { categories } from "@/content/portfolio";
 import { site } from "@/content/site";
 
@@ -25,7 +25,7 @@ export function SiteNav() {
   return <header className="sticky top-0 z-50 border-b border-border bg-background/95 backdrop-blur-sm">
     <a href="#main-content" className="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 bg-background text-accent px-4 py-2">Skip to content</a>
     <nav aria-label="Primary navigation" className="mx-auto max-w-[1240px] px-4 sm:px-6 md:px-10 h-20 md:h-28 flex items-center justify-between gap-4">
-      <Link to="/" aria-label="Prado Strategies home" className="min-w-0 shrink"><img src={logo.url} alt="Prado Strategies" className="h-16 md:h-28 w-auto max-w-full object-contain" /></Link>
+      <Link to="/" aria-label="Prado Strategies home" className="min-w-0 shrink"><img src={logo.url} alt="Prado Strategies" className="h-14 md:h-24 w-auto max-w-full object-contain" /></Link>
       <ul className="hidden lg:flex items-center gap-5 xl:gap-7 shrink-0">
         {NAV_LINKS.map(({label, to}) => <li key={to}><Link to={to} activeOptions={{exact: to === "/"}} activeProps={{"aria-current": "page", className: "text-accent underline underline-offset-4"}} className="font-mono text-[11px] uppercase text-foreground hover:text-accent transition-colors">{label}</Link></li>)}
       </ul>

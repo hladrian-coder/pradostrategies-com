@@ -31,20 +31,20 @@
 }
 
 :root {
-  --background: #F6F3EC;
-  --background-alt: #EDE8DC;
-  --foreground: #1C1A17;
-  --muted: #EDE8DC;
-  --muted-foreground: #5C5A52;
-  --border: #D6CFBE;
-  --accent: #1F4D44;
-  --accent-foreground: #F6F3EC;
-  --brass: #A8823C;
+  --background: #FEF9F1;
+  --background-alt: #F4EEE2;
+  --foreground: #0B1C2C;
+  --muted: #F4EEE2;
+  --muted-foreground: #4E5866;
+  --border: #DCD3C1;
+  --accent: #0F2A44;
+  --accent-foreground: #FEF9F1;
+  --brass: #B08A4A;
   --destructive: #922E32;
-  --overlay: rgba(20, 30, 28, 0.65);
+  --overlay: rgba(11, 28, 44, 0.6);
   --hero-foreground: #F6F3EC;
   --hero-muted: #E8E3D5;
-  --hero-overlay: linear-gradient(to bottom, rgba(20,30,28,0.45) 0%, rgba(20,30,28,0.6) 50%, rgba(15,22,20,0.78) 100%);
+  --hero-overlay: linear-gradient(to bottom, rgba(11,28,44,0.28) 0%, rgba(11,28,44,0.42) 50%, rgba(8,20,32,0.66) 100%);
 }
 
 @layer base {
@@ -116,7 +116,7 @@
 }
 @utility hero-overlay { background: var(--hero-overlay); }
 @utility hero-scrim {
-  background: linear-gradient(to bottom, rgba(15,22,20,0.72) 0%, rgba(15,22,20,0.62) 50%, rgba(15,22,20,0.82) 100%);
+  background: linear-gradient(to bottom, rgba(8,20,32,0.55) 0%, rgba(8,20,32,0.45) 50%, rgba(8,20,32,0.7) 100%);
 }
 @layer base {
   a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }

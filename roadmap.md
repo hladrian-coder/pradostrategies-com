@@ -8,3 +8,4 @@
 - [ ] Preserve existing public URLs, update SEO foundations, and remove unsupported positioning claims.
 - [ ] Test portfolio rules, contact validation, every route, internal links, and mobile navigation.
 - [ ] Record architecture decisions and complete the required package security update.
+- [x] Targeted update: remove two yacht domains, add cubacargoservices.com, new logo, navy palette, brighter hero.

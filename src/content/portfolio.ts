@@ -90,18 +90,6 @@ export const assets: readonly PortfolioAsset[] = [
     "featured": true
   },
   {
-    "domain": "cubaluxuryyacht.com",
-    "category": "maritime",
-    "description": "Digital asset associated with premium yacht experiences, luxury nautical services and related commercial concepts.",
-    "featured": false
-  },
-  {
-    "domain": "cubaluxuryyachts.com",
-    "category": "maritime",
-    "description": "Digital asset associated with luxury yachts, premium nautical experiences and potential yacht-related commercial services.",
-    "featured": false
-  },
-  {
     "domain": "marialagordadiving.com",
     "category": "experiences-travel",
     "description": "Destination-specific digital asset associated with diving experiences and marine tourism around María La Gorda.",
@@ -147,6 +135,12 @@ export const assets: readonly PortfolioAsset[] = [
     "domain": "hernandezl.com",
     "category": "corporate-brand",
     "description": "Personal and professional brand-oriented digital asset.",
+    "featured": false
+  },
+  {
+    "domain": "cubacargoservices.com",
+    "category": "corporate-brand",
+    "description": "Digital asset associated with cargo, logistics, transportation and Cuba-focused commercial service concepts.",
     "featured": false
   }
 ];
