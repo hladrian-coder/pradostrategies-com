@@ -2,6 +2,8 @@ import "./lib/error-capture";
 
 import { consumeLastCapturedError } from "./lib/error-capture";
 import { renderErrorPage } from "./lib/error-page";
+import { renderMarkdownForPath } from "./lib/markdown";
+import { prefersMarkdown } from "./lib/content-negotiation";
 
 type ServerEntry = {
   fetch: (request: Request, env: unknown, ctx: unknown) => Promise<Response> | Response;
@@ -40,9 +42,34 @@ async function normalizeCatastrophicSsrResponse(response: Response): Promise<Res
 export default {
   async fetch(request: Request, env: unknown, ctx: unknown) {
     try {
+      const url = new URL(request.url);
+
+      if (request.method === "GET" && prefersMarkdown(request.headers.get("accept"))) {
+        const markdown = renderMarkdownForPath(url.pathname);
+        if (markdown !== undefined) {
+          return new Response(markdown, {
+            headers: {
+              "content-type": "text/markdown; charset=utf-8",
+              "link": `<${url.origin}${url.pathname}>; rel="alternate"; type="text/html"`,
+            },
+          });
+        }
+      }
+
       const handler = await getServerEntry();
-      const response = await handler.fetch(request, env, ctx);
-      return await normalizeCatastrophicSsrResponse(response);
+      let response = await handler.fetch(request, env, ctx);
+      response = await normalizeCatastrophicSsrResponse(response);
+
+      if (request.method === "GET" && url.pathname === "/" && (response.headers.get("content-type") ?? "").includes("text/html")) {
+        const headers = new Headers(response.headers);
+        headers.append(
+          "link",
+          `<${url.origin}/llms.txt>; rel="alternate"; type="text/plain", <${url.origin}/>; rel="alternate"; type="text/markdown"`,
+        );
+        response = new Response(response.body, { status: response.status, statusText: response.statusText, headers });
+      }
+
+      return response;
     } catch (error) {
       console.error(error);
       return new Response(renderErrorPage(), {

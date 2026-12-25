@@ -51,6 +51,7 @@ export function SiteFooter() {
         <nav aria-label="Portfolio categories"><ul className="grid gap-2">{categories.map((category) => <li key={category.id}><Link to={category.path} className="font-mono text-[11px] uppercase text-muted-foreground hover:text-accent">{category.title}</Link></li>)}</ul></nav>
       </div>
       <div aria-label="Legal disclaimer" className="mt-10 pt-6 border-t border-border max-w-[920px] space-y-3 text-[13px] leading-relaxed text-muted-foreground">{site.footerDisclaimer.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}</div>
+      <nav aria-label="Legal navigation" className="mt-5"><Link to="/terms" className="font-mono text-[11px] uppercase text-muted-foreground hover:text-accent">Terms of Use</Link></nav>
     </div>
   </footer>;
 }

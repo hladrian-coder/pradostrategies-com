@@ -1,8 +1,19 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { PageHeader, PageLayout, CTASection } from "@/components/site-chrome";
-import { pageHead } from "@/lib/seo";
+import { site } from "@/content/site";
+import { breadcrumbJsonLd, pageHead } from "@/lib/seo";
 export const Route = createFileRoute("/investment-thesis")({
-  head: () => pageHead("Investment Thesis | Prado Strategies", "A sector-focused, long-term approach to digital asset selection, geographic positioning and commercial utility in Cuba's evolving landscape.", "/investment-thesis"),
+  head: () => pageHead("Investment Thesis | Prado Strategies", "A sector-focused, long-term approach to digital asset selection, geographic positioning and commercial utility in Cuba's evolving landscape.", "/investment-thesis", [
+    {
+      "@context": "https://schema.org", "@type": "Article",
+      headline: "Investment Thesis | Prado Strategies",
+      description: "A sector-focused, long-term approach to digital asset selection, geographic positioning and commercial utility in Cuba's evolving landscape.",
+      url: `${site.origin}/investment-thesis`,
+      author: { "@type": "Organization", name: site.name },
+      publisher: { "@type": "Organization", name: site.name },
+    },
+    breadcrumbJsonLd([{ name: "Home", path: "/" }, { name: "Investment Thesis", path: "/investment-thesis" }]),
+  ]),
   component: ThesisPage,
 });
 const sections = [

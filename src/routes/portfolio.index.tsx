@@ -2,9 +2,22 @@ import { createFileRoute } from "@tanstack/react-router";
 import { PageHeader, PageLayout, SectionHeader, CTASection } from "@/components/site-chrome";
 import { AssetGrid, CategoryNavigation, PortfolioDisclaimer } from "@/components/portfolio-content";
 import { categories, assetsInCategory } from "@/content/portfolio";
-import { pageHead } from "@/lib/seo";
+import { site } from "@/content/site";
+import { pageHead, breadcrumbJsonLd } from "@/lib/seo";
 export const Route = createFileRoute("/portfolio/")({
-  head: () => pageHead("Portfolio | Prado Strategies", "Explore Prado Strategies' focused portfolio of digital assets across aviation, maritime, experiences, intelligence and corporate brands.", "/portfolio"),
+  head: () => pageHead("Portfolio | Prado Strategies", "Explore Prado Strategies' focused portfolio of digital assets across aviation, maritime, experiences, intelligence and corporate brands.", "/portfolio", [
+    {
+      "@context": "https://schema.org", "@type": "CollectionPage", name: "Portfolio | Prado Strategies",
+      url: `${site.origin}/portfolio`,
+      mainEntity: {
+        "@type": "ItemList",
+        itemListElement: categories.map((category, index) => ({
+          "@type": "ListItem", position: index + 1, name: category.title, url: `${site.origin}${category.path}`,
+        })),
+      },
+    },
+    breadcrumbJsonLd([{ name: "Home", path: "/" }, { name: "Portfolio", path: "/portfolio" }]),
+  ]),
   component: PortfolioPage,
 });
 function PortfolioPage() {

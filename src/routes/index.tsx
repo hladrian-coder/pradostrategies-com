@@ -11,15 +11,18 @@ import { site, principles } from "@/content/site";
 import { pageHead } from "@/lib/seo";
 
 export const Route = createFileRoute("/")({
-  head: () => ({
-    ...pageHead("Prado Strategies | Strategic Digital Assets for Cuba's Next Economy", site.description, "/"),
-    scripts: [{type: "application/ld+json", children: JSON.stringify({
+  head: () => pageHead("Prado Strategies | Strategic Digital Assets for Cuba's Next Economy", site.description, "/", [
+    {
       "@context": "https://schema.org", "@type": "Organization", name: site.name,
       url: site.origin, logo: `${site.origin}${logo.url}`, description: site.description,
       email: site.email, sameAs: SOCIALS.map(([,url]) => url),
       address: {"@type": "PostalAddress", addressLocality: "Miami", addressRegion: "FL", addressCountry: "US"},
-    })}],
-  }),
+    },
+    {
+      "@context": "https://schema.org", "@type": "WebSite", name: site.name,
+      url: site.origin, description: site.description,
+    },
+  ]),
   component: HomePage,
 });
 const focusDescriptions: Record<string,string> = {

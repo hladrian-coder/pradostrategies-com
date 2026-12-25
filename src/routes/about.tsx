@@ -1,7 +1,11 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { PageHeader, PageLayout, SectionHeader, CTASection } from "@/components/site-chrome";
-import { pageHead } from "@/lib/seo";
-export const Route = createFileRoute("/about")({head: () => pageHead("About Prado Strategies", "A privately held digital asset holding company focused on sector relevance, commercial utility and long-term positioning around Cuba.", "/about"), component: AboutPage});
+import { site } from "@/content/site";
+import { pageHead, breadcrumbJsonLd } from "@/lib/seo";
+export const Route = createFileRoute("/about")({head: () => pageHead("About Prado Strategies", "A privately held digital asset holding company focused on sector relevance, commercial utility and long-term positioning around Cuba.", "/about", [
+  { "@context": "https://schema.org", "@type": "AboutPage", name: "About Prado Strategies", url: `${site.origin}/about`, about: { "@type": "Organization", name: site.name } },
+  breadcrumbJsonLd([{ name: "Home", path: "/" }, { name: "About", path: "/about" }]),
+]), component: AboutPage});
 const investmentPrinciples = [
   {title:"Strategic Selection", body:"Select digital assets for identifiable commercial applications and clear positioning."},
   {title:"Sector Focus", body:"Focus on aviation, maritime, experiences and business intelligence rather than indiscriminate accumulation."},

@@ -2,8 +2,18 @@ import { createFileRoute } from "@tanstack/react-router";
 import { PageHeader, PageLayout, CTASection } from "@/components/site-chrome";
 import { InsightPreview } from "@/components/insight-preview";
 import { insights, isPublished } from "@/content/insights";
-import { pageHead } from "@/lib/seo";
-export const Route = createFileRoute("/insights")({head: () => pageHead("Insights & Perspectives | Prado Strategies", "Editorial concepts exploring aviation, maritime infrastructure, commercial connectivity and digital assets in Cuba's evolving landscape.", "/insights"), component: InsightsPage});
+import { site } from "@/content/site";
+import { breadcrumbJsonLd, itemListJsonLd, pageHead } from "@/lib/seo";
+export const Route = createFileRoute("/insights")({head: () => {
+  const published = insights.filter(isPublished);
+  return pageHead("Insights & Perspectives | Prado Strategies", "Editorial concepts exploring aviation, maritime infrastructure, commercial connectivity and digital assets in Cuba's evolving landscape.", "/insights", [
+    {
+      "@context": "https://schema.org", "@type": "CollectionPage", name: "Insights & Perspectives | Prado Strategies", url: `${site.origin}/insights`,
+      ...(published.length > 0 ? { mainEntity: itemListJsonLd(published.map((i) => ({ name: i.title, url: `${site.origin}/insights/${i.slug}` }))) } : {}),
+    },
+    breadcrumbJsonLd([{ name: "Home", path: "/" }, { name: "Insights", path: "/insights" }]),
+  ]);
+}, component: InsightsPage});
 function InsightsPage() {
   const published = insights.filter(isPublished);
   const concepts = insights.filter((insight) => !isPublished(insight));
