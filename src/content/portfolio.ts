@@ -120,24 +120,6 @@ export const assets: readonly PortfolioAsset[] = [
     "featured": true
   },
   {
-    "domain": "pradostrategies.com",
-    "category": "corporate-brand",
-    "description": "Corporate digital asset representing the Prado Strategies holding company and portfolio.",
-    "featured": false
-  },
-  {
-    "domain": "royalpalmelite.com",
-    "category": "corporate-brand",
-    "description": "Brand asset associated with Royal Palm Elite Services.",
-    "featured": false
-  },
-  {
-    "domain": "hernandezl.com",
-    "category": "corporate-brand",
-    "description": "Personal and professional brand-oriented digital asset.",
-    "featured": false
-  },
-  {
     "domain": "cubacargoservices.com",
     "category": "corporate-brand",
     "description": "Digital asset associated with cargo, logistics, transportation and Cuba-focused commercial service concepts.",
