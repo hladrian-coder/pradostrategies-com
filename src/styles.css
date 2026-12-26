@@ -115,6 +115,9 @@
   @media (min-width: 768px) { padding-inline: 40px; }
 }
 @utility hero-overlay { background: var(--hero-overlay); }
+@utility hero-side-scrim {
+  background: linear-gradient(to right, rgba(8,20,32,0.58) 0%, rgba(8,20,32,0.38) 32%, rgba(8,20,32,0.08) 62%, rgba(8,20,32,0) 80%);
+}
 @utility hero-scrim {
   background: linear-gradient(to bottom, rgba(8,20,32,0.55) 0%, rgba(8,20,32,0.45) 50%, rgba(8,20,32,0.7) 100%);
 }

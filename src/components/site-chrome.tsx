@@ -10,6 +10,7 @@ import { site } from "@/content/site";
 export const NAV_LINKS = [
   { label: "Home", to: "/" },
   { label: "Portfolio", to: "/portfolio" },
+  { label: "Advisory", to: "/services/cuba-advisory" },
   { label: "Investment Thesis", to: "/investment-thesis" },
   { label: "Insights", to: "/insights" },
   { label: "About", to: "/about" },
@@ -25,7 +26,7 @@ export function SiteNav() {
   return <header className="sticky top-0 z-50 border-b border-border bg-background/95 backdrop-blur-sm">
     <a href="#main-content" className="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 bg-background text-accent px-4 py-2">Skip to content</a>
     <nav aria-label="Primary navigation" className="mx-auto max-w-[1240px] px-4 sm:px-6 md:px-10 h-20 md:h-28 flex items-center justify-between gap-4">
-      <Link to="/" aria-label="Prado Strategies home" className="min-w-0 shrink"><img src={logo.url} alt="Prado Strategies" className="h-[68px] md:h-[104px] w-auto max-w-full object-contain" /></Link>
+      <Link to="/" aria-label="Prado Strategies home" className="min-w-0 shrink"><img src={logo.url} alt="Prado Strategies" className="h-[34px] md:h-[52px] w-auto max-w-full object-contain" /></Link>
       <ul className="hidden lg:flex items-center gap-5 xl:gap-7 shrink-0">
         {NAV_LINKS.map(({label, to}) => <li key={to}><Link to={to} activeOptions={{exact: to === "/"}} activeProps={{"aria-current": "page", className: "text-accent underline underline-offset-4"}} className="font-mono text-[11px] uppercase text-foreground hover:text-accent transition-colors">{label}</Link></li>)}
       </ul>
@@ -46,7 +47,7 @@ export function SiteFooter() {
   return <footer className="bg-background">
     <div className="mx-auto max-w-[1240px] px-6 md:px-10 py-14">
       <div className="grid md:grid-cols-[1.1fr_1fr_1fr] gap-10 items-start">
-        <div className="min-w-0"><Link to="/"><img src={logo.url} alt="Prado Strategies" className="h-20 w-auto max-w-full object-contain" /></Link><p className="mt-3 font-mono text-[11px] text-muted-foreground">© 2026 Prado Strategies · Miami, Florida</p><ul className="mt-5 flex flex-wrap gap-x-5 gap-y-2">{SOCIALS.map(([label,href]) => <li key={href}><a href={href} target="_blank" rel="me noopener noreferrer" className="font-mono text-[11px] text-muted-foreground hover:text-accent">{label}</a></li>)}</ul></div>
+        <div className="min-w-0"><Link to="/"><img src={logo.url} alt="Prado Strategies" className="h-10 w-auto max-w-full object-contain" /></Link><p className="mt-3 font-mono text-[11px] text-muted-foreground">© 2026 Prado Strategies · Miami, Florida</p><ul className="mt-5 flex flex-wrap gap-x-5 gap-y-2">{SOCIALS.map(([label,href]) => <li key={href}><a href={href} target="_blank" rel="me noopener noreferrer" className="font-mono text-[11px] text-muted-foreground hover:text-accent">{label}</a></li>)}</ul></div>
         <nav aria-label="Footer navigation"><ul className="grid gap-2">{NAV_LINKS.map(({label,to}) => <li key={to}><Link to={to} className="font-mono text-[11px] uppercase text-muted-foreground hover:text-accent">{label}</Link></li>)}</ul></nav>
         <nav aria-label="Portfolio categories"><ul className="grid gap-2">{categories.map((category) => <li key={category.id}><Link to={category.path} className="font-mono text-[11px] uppercase text-muted-foreground hover:text-accent">{category.title}</Link></li>)}</ul></nav>
       </div>

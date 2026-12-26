@@ -30,6 +30,7 @@ import { Route as PortfolioExperiencesTravelRouteImport } from './routes/portfol
 import { Route as PortfolioIntelligenceRouteImport } from './routes/portfolio.intelligence'
 import { Route as PortfolioMaritimeRouteImport } from './routes/portfolio.maritime'
 import { Route as PortfolioPrivateAviationRouteImport } from './routes/portfolio.private-aviation'
+import { Route as ServicesCubaAdvisoryRouteImport } from './routes/services.cuba-advisory'
 import { Route as Char91DotmcpChar93InvokeToolToolRouteImport } from './routes/[.mcp]/invoke-tool/$tool'
 import { Route as Char91DotwellKnownChar93McpServerCardChar91DotChar93jsonRouteImport } from './routes/[.well-known]/mcp/server-card[.]json'
 
@@ -142,6 +143,11 @@ const PortfolioPrivateAviationRoute =
     path: '/portfolio/private-aviation',
     getParentRoute: () => rootRouteImport,
   } as any)
+const ServicesCubaAdvisoryRoute = ServicesCubaAdvisoryRouteImport.update({
+  id: '/services/cuba-advisory',
+  path: '/services/cuba-advisory',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const Char91DotmcpChar93InvokeToolToolRoute =
   Char91DotmcpChar93InvokeToolToolRouteImport.update({
     id: '/.mcp/invoke-tool/$tool',
@@ -176,6 +182,7 @@ export interface FileRoutesByFullPath {
   '/portfolio/intelligence': typeof PortfolioIntelligenceRoute
   '/portfolio/maritime': typeof PortfolioMaritimeRoute
   '/portfolio/private-aviation': typeof PortfolioPrivateAviationRoute
+  '/services/cuba-advisory': typeof ServicesCubaAdvisoryRoute
   '/portfolio/': typeof PortfolioIndexRoute
   '/.mcp/invoke-tool/$tool': typeof Char91DotmcpChar93InvokeToolToolRoute
   '/.well-known/mcp/server-card.json': typeof Char91DotwellKnownChar93McpServerCardChar91DotChar93jsonRoute
@@ -201,6 +208,7 @@ export interface FileRoutesByTo {
   '/portfolio/intelligence': typeof PortfolioIntelligenceRoute
   '/portfolio/maritime': typeof PortfolioMaritimeRoute
   '/portfolio/private-aviation': typeof PortfolioPrivateAviationRoute
+  '/services/cuba-advisory': typeof ServicesCubaAdvisoryRoute
   '/portfolio': typeof PortfolioIndexRoute
   '/.mcp/invoke-tool/$tool': typeof Char91DotmcpChar93InvokeToolToolRoute
   '/.well-known/mcp/server-card.json': typeof Char91DotwellKnownChar93McpServerCardChar91DotChar93jsonRoute
@@ -227,6 +235,7 @@ export interface FileRoutesById {
   '/portfolio/intelligence': typeof PortfolioIntelligenceRoute
   '/portfolio/maritime': typeof PortfolioMaritimeRoute
   '/portfolio/private-aviation': typeof PortfolioPrivateAviationRoute
+  '/services/cuba-advisory': typeof ServicesCubaAdvisoryRoute
   '/portfolio/': typeof PortfolioIndexRoute
   '/.mcp/invoke-tool/$tool': typeof Char91DotmcpChar93InvokeToolToolRoute
   '/.well-known/mcp/server-card.json': typeof Char91DotwellKnownChar93McpServerCardChar91DotChar93jsonRoute
@@ -254,6 +263,7 @@ export interface FileRouteTypes {
     | '/portfolio/intelligence'
     | '/portfolio/maritime'
     | '/portfolio/private-aviation'
+    | '/services/cuba-advisory'
     | '/portfolio/'
     | '/.mcp/invoke-tool/$tool'
     | '/.well-known/mcp/server-card.json'
@@ -279,6 +289,7 @@ export interface FileRouteTypes {
     | '/portfolio/intelligence'
     | '/portfolio/maritime'
     | '/portfolio/private-aviation'
+    | '/services/cuba-advisory'
     | '/portfolio'
     | '/.mcp/invoke-tool/$tool'
     | '/.well-known/mcp/server-card.json'
@@ -304,6 +315,7 @@ export interface FileRouteTypes {
     | '/portfolio/intelligence'
     | '/portfolio/maritime'
     | '/portfolio/private-aviation'
+    | '/services/cuba-advisory'
     | '/portfolio/'
     | '/.mcp/invoke-tool/$tool'
     | '/.well-known/mcp/server-card.json'
@@ -330,6 +342,7 @@ export interface RootRouteChildren {
   PortfolioIntelligenceRoute: typeof PortfolioIntelligenceRoute
   PortfolioMaritimeRoute: typeof PortfolioMaritimeRoute
   PortfolioPrivateAviationRoute: typeof PortfolioPrivateAviationRoute
+  ServicesCubaAdvisoryRoute: typeof ServicesCubaAdvisoryRoute
   PortfolioIndexRoute: typeof PortfolioIndexRoute
   Char91DotmcpChar93InvokeToolToolRoute: typeof Char91DotmcpChar93InvokeToolToolRoute
   Char91DotwellKnownChar93McpServerCardChar91DotChar93jsonRoute: typeof Char91DotwellKnownChar93McpServerCardChar91DotChar93jsonRoute
@@ -484,6 +497,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PortfolioPrivateAviationRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/services/cuba-advisory': {
+      id: '/services/cuba-advisory'
+      path: '/services/cuba-advisory'
+      fullPath: '/services/cuba-advisory'
+      preLoaderRoute: typeof ServicesCubaAdvisoryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/.mcp/invoke-tool/$tool': {
       id: '/.mcp/invoke-tool/$tool'
       path: '/.mcp/invoke-tool/$tool'
@@ -523,6 +543,7 @@ const rootRouteChildren: RootRouteChildren = {
   PortfolioIntelligenceRoute: PortfolioIntelligenceRoute,
   PortfolioMaritimeRoute: PortfolioMaritimeRoute,
   PortfolioPrivateAviationRoute: PortfolioPrivateAviationRoute,
+  ServicesCubaAdvisoryRoute: ServicesCubaAdvisoryRoute,
   PortfolioIndexRoute: PortfolioIndexRoute,
   Char91DotmcpChar93InvokeToolToolRoute: Char91DotmcpChar93InvokeToolToolRoute,
   Char91DotwellKnownChar93McpServerCardChar91DotChar93jsonRoute:

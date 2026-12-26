@@ -12,6 +12,7 @@ const PAGE_LASTMOD = "2026-11-29";
 const CONTENT_LASTMOD = "2026-11-29"; // src/content/portfolio.ts
 const STATIC_LASTMOD = "2026-11-27"; // approach, investment-thesis, insights, about, contact
 const TERMS_LASTMOD = "2026-12-25"; // terms
+const CUBA_ADVISORY_LASTMOD = "2026-12-26"; // services/cuba-advisory
 
 export const Route = createFileRoute("/sitemap.xml")({
   server: {
@@ -28,6 +29,7 @@ export const Route = createFileRoute("/sitemap.xml")({
           { path: "/insights", changefreq: "monthly", priority: "0.8", lastmod: STATIC_LASTMOD },
           { path: "/about", changefreq: "monthly", priority: "0.7", lastmod: STATIC_LASTMOD },
           { path: "/contact", changefreq: "monthly", priority: "0.7", lastmod: STATIC_LASTMOD },
+          { path: "/services/cuba-advisory", changefreq: "monthly", priority: "0.8", lastmod: CUBA_ADVISORY_LASTMOD },
           { path: "/terms", changefreq: "yearly", priority: "0.3", lastmod: TERMS_LASTMOD },
           ...categories.filter((category) => category.id !== "maritime").map((category) => ({ path: category.path, changefreq: "monthly", priority: "0.8", lastmod: CONTENT_LASTMOD })),
           ...insights.filter(isPublished).map((insight) => ({ path: `/insights/${insight.slug}`, changefreq: "monthly", priority: "0.7", lastmod: insight.publicationDate ?? STATIC_LASTMOD })),

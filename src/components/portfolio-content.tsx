@@ -10,6 +10,7 @@ export function PortfolioAssetCard({asset, categoryLink = true}: {asset: Portfol
     <h3 className="mt-4 font-mono text-[16px] md:text-[18px] text-accent [overflow-wrap:anywhere]">{asset.domain}</h3>
     <p className="mt-4 text-[17px] text-muted-foreground leading-relaxed flex-1">{asset.description}</p>
     {asset.tags && asset.tags.length > 0 && <p className="mt-4 text-sm text-muted-foreground">{asset.tags.join(" · ")}</p>}
+    <p className="mt-4 text-sm text-muted-foreground">Pricing on request</p>
     {categoryLink && <Link to={category.path} className="mt-6 text-[14px] text-accent underline underline-offset-4">Explore {category.title} →</Link>}
   </article>;
 }
