@@ -17,9 +17,7 @@ export const NAV_LINKS = [
   { label: "Contact", to: "/contact" },
 ] as const;
 export const SOCIALS: readonly [string, string][] = [
-  ["LinkedIn", "https://www.linkedin.com/company/pradostrategies"],
-  ["X", "https://x.com/pradostrategies"],
-  ["Instagram", "https://www.instagram.com/pradostrategies"],
+  ["Instagram", "https://www.instagram.com/pradostg/"],
 ];
 export function SiteNav() {
   const [open, setOpen] = useState(false);
